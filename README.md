@@ -6,12 +6,14 @@
 
 1. 在「配置 → 快速编辑」的 [Proxy Group] 下添加一行 `wallet = select,ALL_Filter`。已有 wallet 时不要重复添加。
 2. 用 [Loon-Rule.txt](Loon-Rule.txt) 替换原 [Rule] 段，包括标题，截止到下一个方括号标题之前。保留其他段。先停用覆盖同类服务的旧规则，避免重复。
-3. 保存，开启规则模式。在策略页分别为 AI 和 wallet 选择节点。Apple 建议先选 Proxies，避免普通 Apple 服务默认走直连。所有钱包共享同一出口。
+3. 保存，开启规则模式。在策略页分别为 AI 和 wallet 选择节点。普通 Apple 服务需要直连时，将 Apple 组选为直连，另将本地 push.apple.com 的策略改为 DIRECT。所有钱包共享同一出口。
 4. 打开连接记录，检查 guzzoni.apple.com、mask-api.icloud.com 和 chatgpt.com 命中 AI，kraken.com、bybit.com 和 bitkeep.io 命中 wallet。核对实际出口。
 
 ## 远程使用
 
 与本地方案二选一。仅在 qjw951215-collab/Loon-Rules 的 main 分支已公开并可下载 rules 目录后使用。其他仓库请修改 build.py 的地址再生成。添加同一 wallet 组，按 [Remote.txt](Remote.txt) 分别设置 [Rule] 兜底和 [Remote Rule]。请保留无关的自定义条目，移除旧版本地整合规则。不要重复添加段标题。更新订阅后检查全部 30 份列表。文件按顺序拆分，同一策略可能出现多次。规则来源优先级见 [Loon 文档](https://nsloon.app/docs/Rule/)。
+
+普通 Apple 服务及推送直连时，仅把 03-Proxies 和 04-Apple 的 policy 设为 DIRECT，保留 01-AI 在前及 27-Proxies 原策略。04-Apple 另含 [Apple 网络清单](https://support.apple.com/en-us/101555) 中的税务验证、教育上传、管理图标和三个 DigiCert 证书验证域名。第三方域名规则也会影响其他应用对这些主机的访问。
 
 ## 来源与匹配顺序
 
