@@ -24,4 +24,4 @@
 - 钱包 26 条优先于 Crypto。广告域名优先于国内直连。国内直连的 cn 后缀可能先于基础域名规则命中。国内 IP 的 no-resolve 规则放在原 GEOIP 之前。其余沿用奶昔顺序，最后走 ✈️Final。
 - 以规则类型、匹配值及附加参数为键，首次出现优先。duplicates.tsv 记录忽略项与保留项。基础文件中其余规则可随时恢复。
 - 可选 Optional-Ads.plugin 将上游 6 条接口拒绝改为返回空 JSON 字典，涉及知乎、微博、淘宝、闲鱼、百度地图。仅在了解 HTTPS 解密影响后单独使用，需复写和对应四个主机的 MitM。默认整合不解密 HTTPS。
-- 本仓库是快照。更新 source 内同名文件后用 Python 3 运行 python3 build.py，再检查差异并提交。没有设置定时任务。保留 notices 内的来源及许可文件。发布前确认有权分发基础规则。
+- [自动同步](https://github.com/qjw951215-collab/Loon-Rules/actions/workflows/sync.yml) 每天北京时间 06:37 计划运行，也可手动运行。钱包读取 stash 分支，其他三个源读取 main。上方版本和数量为初始快照。保留 source/base.txt，校验失败或 Remote.txt 变化时停止发布，保留上一版。已导入的列表地址不变，客户端需更新远程规则。保留 notices 内的来源及许可文件。发布前确认有权分发基础规则。
