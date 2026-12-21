@@ -1141,6 +1141,8 @@ DOMAIN,ad-a8.www.zeiri4.com
 DOMAIN,ad-ace.doubleclick.net
 DOMAIN,ad-adapex.io
 DOMAIN,ad-admin.vnay.vn
+DOMAIN,ad-alp.net
+DOMAIN,ad-analyze.jp
 DOMAIN,ad-apac.doubleclick.net
 DOMAIN,ad-api-log.colopl.jp
 DOMAIN,ad-api.adn-plus.com.cn
@@ -1150,6 +1152,7 @@ DOMAIN,ad-api.gl-inet.com
 DOMAIN,ad-api.mannixmarketing.com
 DOMAIN,ad-api.maxnapps.com
 DOMAIN,ad-api.revoaidapp.com
+DOMAIN,ad-arata.com
 DOMAIN,ad-arrow.com
 DOMAIN,ad-assets.futurecdn.net
 DOMAIN,ad-audit.tubemogul.com
@@ -1294,6 +1297,7 @@ DOMAIN,ad.aboutwebservices.com
 DOMAIN,ad.abum.com
 DOMAIN,ad.accesstrade.vn
 DOMAIN,ad.aceplanet.co.kr
+DOMAIN,ad.ad-arata.com
 DOMAIN,ad.ad-srv.net
 DOMAIN,ad.ad-stir.com
 DOMAIN,ad.adacado.com
@@ -1312,6 +1316,7 @@ DOMAIN,ad.adnetwork.net
 DOMAIN,ad.adnow.com
 DOMAIN,ad.adorika.com
 DOMAIN,ad.adpon.jp
+DOMAIN,ad.adresult.jp
 DOMAIN,ad.adriver.ru
 DOMAIN,ad.adsmart.net
 DOMAIN,ad.adsrvr.org
@@ -1352,6 +1357,7 @@ DOMAIN,ad.apps.fm
 DOMAIN,ad.apsalar.com
 DOMAIN,ad.aquamediadirect.com
 DOMAIN,ad.ar.doubleclick.net
+DOMAIN,ad.aspm.jp
 DOMAIN,ad.at.doubleclick.net
 DOMAIN,ad.atdmt.com
 DOMAIN,ad.atown.jp
@@ -1361,6 +1367,7 @@ DOMAIN,ad.aucview.com
 DOMAIN,ad.auditude.com
 DOMAIN,ad.autorace.jp
 DOMAIN,ad.bannerhost.ru
+DOMAIN,ad.bayescom.com
 DOMAIN,ad.be.doubleclick.net
 DOMAIN,ad.bench.utorrent.com
 DOMAIN,ad.bestools.group
@@ -1450,6 +1457,7 @@ DOMAIN,ad.epicoceanadventures.com.au
 DOMAIN,ad.eporner.com
 DOMAIN,ad.eroplay.tech
 DOMAIN,ad.es.doubleclick.net
+DOMAIN,ad.esmplus.com
 DOMAIN,ad.ettoday.net
 DOMAIN,ad.eu.xiaomi.com
 DOMAIN,ad.eurosport.com
@@ -1591,7 +1599,6 @@ DOMAIN,ad.madserving.com
 DOMAIN,ad.magokoro-care-shoku.com
 DOMAIN,ad.mail.ru
 DOMAIN,ad.mangareader.net
-DOMAIN,ad.maoyan.com
 DOMAIN,ad.mastermedia.ru
 DOMAIN,ad.mdmd.info
 DOMAIN,ad.media-servers.net
@@ -1883,6 +1890,7 @@ DOMAIN,ad2.adfarm1.adition.com
 DOMAIN,ad2.adnetwork.net
 DOMAIN,ad2.api.ero-advertising.com
 DOMAIN,ad2.apx.appier.net
+DOMAIN,ad2.bal.dotandad.com
 DOMAIN,ad2.bannerhost.ru
 DOMAIN,ad2.banners.ero-advertising.com
 DOMAIN,ad2.bloggerads.net
@@ -2070,6 +2078,7 @@ DOMAIN,adexp.liftoff.io
 DOMAIN,adexpo.tencentmusic.com
 DOMAIN,adf.dahe.cn
 DOMAIN,adf.ero-advertising.com
+DOMAIN,adfalcon.com
 DOMAIN,adfill.adview.cn
 DOMAIN,adflex.vn
 DOMAIN,adforce.adtech.fr
@@ -2310,6 +2319,7 @@ DOMAIN,ads-rolandgarros.com
 DOMAIN,ads-roularta.adhese.com
 DOMAIN,ads-router-noneu.truecaller.com
 DOMAIN,ads-sdk-api.ranfenghd.com
+DOMAIN,ads-sdk-cn.upltv.com
 DOMAIN,ads-sdk.mattel163.com
 DOMAIN,ads-sdk.nianticlabs.com
 DOMAIN,ads-sdk.upltv.com
@@ -2370,6 +2380,7 @@ DOMAIN,ads.adbroker.de
 DOMAIN,ads.adcorps.com
 DOMAIN,ads.addesktop.com
 DOMAIN,ads.addynamix.com
+DOMAIN,ads.adecosystems.net
 DOMAIN,ads.adelement.com
 DOMAIN,ads.adengage.com
 DOMAIN,ads.adflex.vn
@@ -2574,6 +2585,7 @@ DOMAIN,ads.cnngo.com
 DOMAIN,ads.co.com
 DOMAIN,ads.cobrad.com
 DOMAIN,ads.cocomobi.com
+DOMAIN,ads.coingecko.com
 DOMAIN,ads.collegclub.com
 DOMAIN,ads.collegemix.com
 DOMAIN,ads.colombiaonline.com
@@ -2782,6 +2794,7 @@ DOMAIN,ads.ibest.com.br
 DOMAIN,ads.ibryte.com
 DOMAIN,ads.icloseli.com
 DOMAIN,ads.icq.com
+DOMAIN,ads.idgworldexpo.com
 DOMAIN,ads.idiscountmall.net
 DOMAIN,ads.ign.com
 DOMAIN,ads.illuminatednation.com
@@ -3064,6 +3077,7 @@ DOMAIN,ads.recoletos.es
 DOMAIN,ads.reddit.com
 DOMAIN,ads.rediff.com
 DOMAIN,ads.redlightcenter.com
+DOMAIN,ads.reduxmediagroup.com
 DOMAIN,ads.register.com
 DOMAIN,ads.reklamatik.com
 DOMAIN,ads.reklamlar.net
@@ -3614,6 +3628,7 @@ DOMAIN,adsence.sogou.com
 DOMAIN,adsense.com
 DOMAIN,adsense.google.cn
 DOMAIN,adsense.html5.qq.com
+DOMAIN,adserv.adbonus.com
 DOMAIN,adserv.bravenet.com
 DOMAIN,adserv.lwmn.net
 DOMAIN,adserv.maineguide.com
@@ -3777,6 +3792,7 @@ DOMAIN,adserver.magazyn.pl
 DOMAIN,adserver.matchcraft.com
 DOMAIN,adserver.merc.com
 DOMAIN,adserver.merciless.localstars.com
+DOMAIN,adserver.millionairemate.com
 DOMAIN,adserver.mindshare.de
 DOMAIN,adserver.mobsmith.com
 DOMAIN,adserver.muaban.net
@@ -3946,9 +3962,11 @@ DOMAIN,adstat.4u.pl
 DOMAIN,adstat.izuiyou.com
 DOMAIN,adstatic.kozoom.com
 DOMAIN,adstatic.zhihu.com
+DOMAIN,adstats.mgc-games.com
 DOMAIN,adstats.tencentmusic.com
 DOMAIN,adsterra.com
 DOMAIN,adstextview.qq.com
+DOMAIN,adstore.jp
 DOMAIN,adstrategy.biz.weibo.com
 DOMAIN,adstream.123.sogoucdn.com
 DOMAIN,adstream.cardboardfish.com
@@ -4364,6 +4382,7 @@ DOMAIN,api.ad.snappea.com
 DOMAIN,api.ad.xiaomi.com
 DOMAIN,api.adapi.co.kr
 DOMAIN,api.adcolony.com
+DOMAIN,api.adfalcon.com
 DOMAIN,api.adfurikun.jp
 DOMAIN,api.adnet.mob.com
 DOMAIN,api.ads.newsdigest.jp
@@ -4389,6 +4408,7 @@ DOMAIN,api.smartnews-ads.com
 DOMAIN,api.ssp.xcultur.com
 DOMAIN,api.taboola.com
 DOMAIN,api.taboola.sve.cc
+DOMAIN,api.vungle.akadns.net
 DOMAIN,api.vungle.com
 DOMAIN,api.w.inmobi.com
 DOMAIN,api.yieldlove-ad-serving.net
@@ -4491,6 +4511,7 @@ DOMAIN,at.adtech.redventures.io
 DOMAIN,at.doubleclick.net
 DOMAIN,ata.ero-advertising.com
 DOMAIN,atanx.alicdn.com
+DOMAIN,ateam-ad.jp
 DOMAIN,athena-ads.wikia.com
 DOMAIN,atiws.aipai.com
 DOMAIN,atl0g02nj.com
@@ -4573,6 +4594,7 @@ DOMAIN,ba5la9ccq.com
 DOMAIN,backend-ssp.adstudio.cloud
 DOMAIN,bahpqcq.com
 DOMAIN,baidu-mipdx.cn.miaozhen.com
+DOMAIN,baidu.dsp.tansuotv.com
 DOMAIN,baidu1.cardbaobao.com
 DOMAIN,baidu1.codejie.net
 DOMAIN,baiducom.bj.bcebos.com
@@ -4604,6 +4626,7 @@ DOMAIN,banner.brand.zing.vn
 DOMAIN,banner.cdpoker.com
 DOMAIN,banner.congstar.de
 DOMAIN,banner.cotedazurpalace.com
+DOMAIN,banner.dspcdn.com
 DOMAIN,banner.easyspace.com
 DOMAIN,banner.elisa.net
 DOMAIN,banner.ero-advertising.com
@@ -4922,6 +4945,7 @@ DOMAIN,c23811bc8d067cdb4f00f6af2c918f3d.safeframe.googlesyndication.com
 DOMAIN,c2i-cdn.startappnetwork.com
 DOMAIN,c2i.startappnetwork.com
 DOMAIN,c2s.startappnetwork.com
+DOMAIN,c2shb.ssp.yahoo.com
 DOMAIN,c2vodqlmy.com
 DOMAIN,c2y82fkyv.com
 DOMAIN,c3.taboola.com
@@ -5076,6 +5100,7 @@ DOMAIN,cdn2.ad-center.com
 DOMAIN,cdn2.adflex.vn
 DOMAIN,cdn2.admatic.com.tr
 DOMAIN,cdn2.adsdk.com
+DOMAIN,cdn5.js.ad.dotandad.com
 DOMAIN,cdn93d99x0e.23bei.com
 DOMAIN,cdnads.geeksforgeeks.org
 DOMAIN,cdnboostcache.com
@@ -5933,6 +5958,7 @@ DOMAIN,fhtmpftopdrllm.com
 DOMAIN,fih3r.com
 DOMAIN,fijipic.xyz
 DOMAIN,fikppvmul.com
+DOMAIN,file-hw-ads-o.api.leiniao.com
 DOMAIN,fileh.xyz
 DOMAIN,filter-eu.high-on-ads.com
 DOMAIN,filter.high-on-ads.com
@@ -6581,6 +6607,7 @@ DOMAIN,img.adbox.sina.com.cn
 DOMAIN,img.adpush.cn
 DOMAIN,img.ads.csdn.net
 DOMAIN,img.ads.huntmad.com
+DOMAIN,img.ads.mobilefuse.net
 DOMAIN,img.ads.taptapnetworks.com
 DOMAIN,img.ak.impact-ad.jp
 DOMAIN,img.amp.ad.sina.com.cn
@@ -6650,6 +6677,7 @@ DOMAIN,inferna.iad-03.braze.com
 DOMAIN,infinite-ads.com
 DOMAIN,info.admtech.com.au
 DOMAIN,info.static.startappservice.com
+DOMAIN,ingest.vungle.akadns.net
 DOMAIN,ingest.vungle.com
 DOMAIN,init.startappexchange.com
 DOMAIN,init.supersonicads.com
@@ -7246,6 +7274,7 @@ DOMAIN,media-active.contextweb.com
 DOMAIN,media-ads.zaloapp.com
 DOMAIN,media-event.adsafeprotected.com
 DOMAIN,media-impression.adsafeprotected.com
+DOMAIN,media.ad-lps.net
 DOMAIN,media.admob.com
 DOMAIN,media.adnetwork.vn
 DOMAIN,media.adrcdn.com
@@ -7329,8 +7358,10 @@ DOMAIN,mobilead.kuwo.cn
 DOMAIN,mobileads.dx.cn
 DOMAIN,mobileads.ero-advertising.com
 DOMAIN,mobileads.google.com
+DOMAIN,mobileads.indiatimes.com
 DOMAIN,mobileads.msn.com
 DOMAIN,mobvista.com
+DOMAIN,mon.ad.xelements.cn
 DOMAIN,mon.adx.vn
 DOMAIN,monitor.l.qq.com
 DOMAIN,moon.ibytecdn.cn
@@ -8169,6 +8200,7 @@ DOMAIN,relay-rs.ads.httpool.com
 DOMAIN,remainder22.com
 DOMAIN,remove-ads.xyz
 DOMAIN,reo682syw4.com
+DOMAIN,report-ads-sdk.upltv.com
 DOMAIN,report-stats.ad.jiguang.cn
 DOMAIN,report.adview.cn
 DOMAIN,report02.adtech.fr
@@ -8452,6 +8484,7 @@ DOMAIN,rtb.adcolony.com
 DOMAIN,rtb.adentifi.com
 DOMAIN,rtb.adgebra.co
 DOMAIN,rtb.adgrx.com
+DOMAIN,rtb.adgrx.com.tech.akadns.net
 DOMAIN,rtb.admaster.com.cn
 DOMAIN,rtb.adtiming.com
 DOMAIN,rtb.adventurefeeds.com
@@ -8616,6 +8649,7 @@ DOMAIN,s2dln6sdu.com
 DOMAIN,s2glduwz1.com
 DOMAIN,s2s.lightning-ads.com
 DOMAIN,s2ze6h0miy.com
+DOMAIN,s3-playable-ads.easybrain.com
 DOMAIN,s3kokfksap.com
 DOMAIN,s3m.mediav.com
 DOMAIN,s6cfki4v4.com
@@ -8673,6 +8707,7 @@ DOMAIN,sd.domob.cn
 DOMAIN,sdd.hi1718.com
 DOMAIN,sdgugmgkcwtaij.com
 DOMAIN,sdk-android.ad.smaato.net
+DOMAIN,sdk-config.tanx.com
 DOMAIN,sdk-hb-cfg.smaato.net
 DOMAIN,sdk-ios.ad.smaato.net
 DOMAIN,sdk-tracking.iad-01.braze.com
@@ -9051,6 +9086,7 @@ DOMAIN,static.ad.logic-test.viasat.io
 DOMAIN,static.ad.logic.viasat.io
 DOMAIN,static.ad.org.vn
 DOMAIN,static.ads-twitter.com
+DOMAIN,static.ads.bravesoftware.com
 DOMAIN,static.ads.crakmedia.com
 DOMAIN,static.ads.fanta-olimpiadi.com
 DOMAIN,static.ads.fantagiroditalia.it
@@ -9309,6 +9345,7 @@ DOMAIN,topads.ero-advertising.com
 DOMAIN,torimochi-ad.net
 DOMAIN,tp-rtb-adserver-eu.eu-west-1.elasticbeanstalk.com
 DOMAIN,tp.sgcn.com
+DOMAIN,tpat.api.vungle.akadns.net
 DOMAIN,tpat.api.vungle.com
 DOMAIN,tpc.googlesyndication-cn.com
 DOMAIN,tpc.googlesyndication.com
@@ -9328,6 +9365,7 @@ DOMAIN,track-us.adform.net
 DOMAIN,track.ad.xiaomi.com
 DOMAIN,track.adflex.vn
 DOMAIN,track.adform.net
+DOMAIN,track.adnetwork.vn
 DOMAIN,track.adwo.com
 DOMAIN,track.dmp.youmi.net
 DOMAIN,track.pubmatic.com
@@ -9347,6 +9385,7 @@ DOMAIN,tracking.ero-advertising.com
 DOMAIN,tracking.taboola.com
 DOMAIN,tracking.v2.yieldlove-ad-serving.net
 DOMAIN,tracking.yieldlove-ad-serving.net
+DOMAIN,trading-ad.net
 DOMAIN,traffic.outbrain.com
 DOMAIN,trafficmanager.inmobi.com
 DOMAIN,trapezoid76.com
