@@ -1,0 +1,12 @@
+#!name=可选接口去广告
+#!desc=需要复写和对应域名的 MitM
+[Rewrite]
+request if ${url} ~= /^https:\/\/api\.zhihu\.com\/commercial_api\/real_time_launch_v2([\/?]|$)/ then reject_dict(200)
+request if ${url} ~= /^https:\/\/sdkapp\.uve\.weibo\.com\/[^?]*\?([^&]*&)*sub_ad_type=splash(&|$)/ then reject_dict(200)
+request if ${url} ~= /^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.alibaba\.advertisementservice\.getadv([\/?]|$)/ then reject_dict(200)
+request if ${url} ~= /^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.taobao\.idle\.home\.welcome([\/?]|$)/ then reject_dict(200)
+request if ${url} ~= /^https:\/\/newclient\.map\.baidu\.com\/client\/phpui2\/?\?([^&]*&)*qt=ads(&|$)/ then reject_dict(200)
+request if ${url} ~= /^https:\/\/sdkapp\.uve\.weibo\.com\/interface\/sdk\/actionad\.php([?]|$)/ then reject_dict(200)
+
+[MitM]
+hostname = api.zhihu.com, sdkapp.uve.weibo.com, acs.m.taobao.com, newclient.map.baidu.com

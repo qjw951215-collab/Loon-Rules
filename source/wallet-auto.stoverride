@@ -1,0 +1,33 @@
+name: wallet · 钱包手动选节点
+desc: 自动收录当前配置的全部节点，请在 wallet 组手动选择出口
+rules:
+- DOMAIN-SUFFIX,bybit.eu,wallet
+- DOMAIN,bybit.ada.support,wallet
+- DOMAIN,bybit-exchange.github.io,wallet
+- DOMAIN-SUFFIX,bitget.com,wallet
+- DOMAIN-SUFFIX,bybit.biz,wallet
+- DOMAIN-SUFFIX,bybit.cloud,wallet
+- DOMAIN-SUFFIX,bybit.com,wallet
+- DOMAIN-SUFFIX,bybit-global.com,wallet
+- DOMAIN-SUFFIX,bybitglobal.com,wallet
+- DOMAIN-SUFFIX,kraken.com,wallet
+- DOMAIN-SUFFIX,bycsi.com,wallet
+- DOMAIN-SUFFIX,bybitglobal.net,wallet
+- DOMAIN-SUFFIX,bybitapp.com,wallet
+- DOMAIN-SUFFIX,bybitcdn.com,wallet
+- DOMAIN-SUFFIX,bytick.com,wallet
+- DOMAIN-SUFFIX,byapis.com,wallet
+- DOMAIN-SUFFIX,krak.app,wallet
+- DOMAIN-SUFFIX,krak.com,wallet
+- DOMAIN-SUFFIX,kraken.app,wallet
+- DOMAIN-SUFFIX,kraken.tech,wallet
+- DOMAIN-SUFFIX,krakenstatic.com,wallet
+- DOMAIN-SUFFIX,bitgetwallet.com,wallet
+- DOMAIN-SUFFIX,bitkeep.com,wallet
+- DOMAIN-SUFFIX,bitkeep.org,wallet
+- DOMAIN-SUFFIX,bitkeep.io,wallet
+- DOMAIN-SUFFIX,bitgetimg.com,wallet
+proxy-groups:
+- name: wallet
+  type: select
+  include-all: true
