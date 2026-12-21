@@ -12,6 +12,15 @@ ai=rules('AppleAI.sgmodule')
 siri=[l.split('{{{')[0]+'AI' for l in ai if l.endswith('{{{固定出口}}}')]
 apple=[l.split('{{{')[0]+'Apple' for l in ai if l.endswith('{{{Apple出口}}}')]
 assert len(siri)+len(apple)==len(ai) and min(len(siri),len(apple))>10
+# Loon-only additions survive refreshes of the four source files.
+extra_apple = """DOMAIN-SUFFIX,vertexsmb.com
+DOMAIN,upload.appleschoolcontent.com
+DOMAIN,icons.axm-usercontent-apple.com
+DOMAIN,crl3.digicert.com
+DOMAIN,crl4.digicert.com
+DOMAIN,ocsp.digicert.com
+""".splitlines()
+apple.extend(line + ',Apple' for line in extra_apple)
 wallet=[l[2:] for l in read('wallet-auto.stoverride') if l.startswith('- DOMAIN')]
 ad=rules('AdBlockLite.sgmodule')
 cn=rules('ChinaDirect.sgmodule')
@@ -44,6 +53,10 @@ def match(host):
         if (t=='DOMAIN' and host==k) or (t=='DOMAIN-SUFFIX' and (host==k or host.endswith('.'+k))) or (t=='DOMAIN-KEYWORD' and k in host):return p
 for host,p in [('guzzoni.apple.com','AI'),('mask-api.icloud.com','AI'),('chatgpt.com','AI'),('www.apple.com','Apple'),('push.apple.com','Proxies'),('krak.app','wallet'),('api.bybit.com','wallet'),('bitkeep.io','wallet'),('www.baidu.com','DIRECT'),('003store.com','REJECT')]:
     assert match(host)==p,(host,match(host))
+for host in ('apple-relay.apple.com', 'apple-relay.cloudflare.com', 'apple-relay.fastly-edge.com', 'cp4.cloudflare.com', 'test.smoot.apple.com', 'api.openai.com'):
+    assert match(host) == 'AI', host
+for rule in extra_apple:
+    assert match(rule.split(',')[1]) == 'Apple', rule
 folder=Path('rules')
 folder.mkdir(exist_ok=True)
 for f in folder.glob('*.list'):f.unlink()
