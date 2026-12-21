@@ -84,6 +84,12 @@ DOMAIN-SUFFIX,appstore.com,Apple
 DOMAIN-SUFFIX,applemusic.com,Apple
 DOMAIN-SUFFIX,cdn-apple.com,Apple
 DOMAIN,appldnld.apple.com.edgesuite.net,Apple
+DOMAIN-SUFFIX,vertexsmb.com,Apple
+DOMAIN,upload.appleschoolcontent.com,Apple
+DOMAIN,icons.axm-usercontent-apple.com,Apple
+DOMAIN,crl3.digicert.com,Apple
+DOMAIN,crl4.digicert.com,Apple
+DOMAIN,ocsp.digicert.com,Apple
 DOMAIN,003store.com,REJECT
 DOMAIN,007bq3y7e5.com,REJECT
 DOMAIN,00k456wyh.com,REJECT
