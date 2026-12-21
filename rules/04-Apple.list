@@ -21,3 +21,9 @@ DOMAIN-SUFFIX,appstore.com
 DOMAIN-SUFFIX,applemusic.com
 DOMAIN-SUFFIX,cdn-apple.com
 DOMAIN,appldnld.apple.com.edgesuite.net
+DOMAIN-SUFFIX,vertexsmb.com
+DOMAIN,upload.appleschoolcontent.com
+DOMAIN,icons.axm-usercontent-apple.com
+DOMAIN,crl3.digicert.com
+DOMAIN,crl4.digicert.com
+DOMAIN,ocsp.digicert.com
