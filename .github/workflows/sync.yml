@@ -1,7 +1,7 @@
 name: Sync Loon rules
 on:
   schedule:
-    - cron: '37 22 * * *'
+    - cron: '53 1,5,9,13,17,21 * * *'
   workflow_dispatch:
   push:
     branches: [main]
