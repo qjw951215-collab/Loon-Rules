@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Refresh four public sources
+      - name: Refresh five public sources
         shell: bash
         run: |
           set -euo pipefail
@@ -27,6 +27,7 @@ jobs:
           fetch Shadowrocket-AI main AppleAI.sgmodule
           fetch stable-wallet-rules stash wallet-auto.stoverride
           fetch Shadowrocket-Stash-AdBlock main AdBlockLite.sgmodule
+          fetch shadowrocket-tiktok main TikTok.srmodule
           fetch Shadowrocket-CN main ChinaDirect.sgmodule
       - name: Build and verify existing subscription paths
         run: |
@@ -34,9 +35,9 @@ jobs:
           git diff --exit-code -- Remote.txt source/base.txt
       - name: Publish only validated changes
         run: |
-          git add source/*.sgmodule source/wallet-auto.stoverride rules/*.list Loon-Rule.txt duplicates.tsv Optional-Ads.plugin
+          git add source/TikTok.srmodule source/*.sgmodule source/wallet-auto.stoverride rules/*.list Loon-Rule.txt duplicates.tsv Optional-Ads.plugin
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Sync four upstream rule sources'
+          git commit -m 'Sync five upstream rule sources'
           git push origin HEAD:main

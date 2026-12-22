@@ -12,7 +12,7 @@ ai=rules('AppleAI.sgmodule')
 siri=[l.split('{{{')[0]+'AI' for l in ai if l.endswith('{{{固定出口}}}')]
 apple=[l.split('{{{')[0]+'Apple' for l in ai if l.endswith('{{{Apple出口}}}')]
 assert len(siri)+len(apple)==len(ai) and min(len(siri),len(apple))>10
-# Loon-only additions survive refreshes of the four source files.
+# Loon-only additions survive refreshes of the upstream files.
 extra_apple = """DOMAIN-SUFFIX,vertexsmb.com
 DOMAIN,upload.appleschoolcontent.com
 DOMAIN,icons.axm-usercontent-apple.com
@@ -43,6 +43,17 @@ for section,ls in chunks:
             continue
         seen[key]=l
         rows.append(l)
+# Match TikTok CDN hosts before Microsoft's shared edgesuite.net suffix.
+tiktok = [line for line in rows if line.endswith(',Tiktok')]
+rows = [line for line in rows if not line.endswith(',Tiktok')]
+pos = next(i for i, line in enumerate(rows) if line.endswith(',Microsoft'))
+module = read('TikTok.srmodule')
+entries = [s.strip() for s in module[module.index('[Rule]')+1:] if s.strip() and not s.strip().startswith('#')]
+assert len(entries) >= 40 and all(s.endswith(',{{{固定出口}}}') for s in entries)
+extra = [s.rsplit(',', 1)[0] for s in entries]
+assert 'DOMAIN-SUFFIX,tiktok.com' in extra
+assert all(re.fullmatch(r'DOMAIN(?:-SUFFIX)?,[a-z0-9.-]+', line) for line in extra)
+rows[pos:pos] = list(dict.fromkeys([line + ',Tiktok' for line in extra] + tiktok))
 assert rows[-1]=='FINAL,✈️Final'
 write('Loon-Rule.txt',['[Rule]']+rows)
 write('duplicates.tsv',report)
@@ -57,13 +68,19 @@ for host in ('apple-relay.apple.com', 'apple-relay.cloudflare.com', 'apple-relay
     assert match(host) == 'AI', host
 for rule in extra_apple:
     assert match(rule.split(',')[1]) == 'Apple', rule
+for line in extra:
+    host = line.split(',')[1]
+    assert match(host) == 'Tiktok', host
+assert match('example.edgesuite.net') == 'Microsoft'
 folder=Path('rules')
 folder.mkdir(exist_ok=True)
 for f in folder.glob('*.list'):f.unlink()
 remote=['[Rule]',rows[-1],'','[Remote Rule]']
 check=[]
 for i,(p,group) in enumerate(groupby(rows[:-1],key=lambda l:l.split(',')[2]),1):
-    name=f"{i:02d}-"+re.sub('[^A-Za-z0-9]','',p)
+    # Keep existing subscription URLs even when the match order changes.
+    number = {'Tiktok': 26, 'Microsoft': 25}.get(p, i)
+    name=f"{number:02d}-"+re.sub('[^A-Za-z0-9]','',p)
     f=folder/(name+'.list')
     items=[]
     for l in group:

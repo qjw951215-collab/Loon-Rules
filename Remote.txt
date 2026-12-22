@@ -26,8 +26,8 @@ https://raw.githubusercontent.com/qjw951215-collab/Loon-Rules/main/rules/21-HBO.
 https://raw.githubusercontent.com/qjw951215-collab/Loon-Rules/main/rules/22-DisneyPlus.list,policy=DisneyPlus,tag=22-DisneyPlus,enabled=true
 https://raw.githubusercontent.com/qjw951215-collab/Loon-Rules/main/rules/23-Bahamut.list,policy=Bahamut,tag=23-Bahamut,enabled=true
 https://raw.githubusercontent.com/qjw951215-collab/Loon-Rules/main/rules/24-Bilibili.list,policy=Bilibili,tag=24-Bilibili,enabled=true
-https://raw.githubusercontent.com/qjw951215-collab/Loon-Rules/main/rules/25-Microsoft.list,policy=Microsoft,tag=25-Microsoft,enabled=true
 https://raw.githubusercontent.com/qjw951215-collab/Loon-Rules/main/rules/26-Tiktok.list,policy=Tiktok,tag=26-Tiktok,enabled=true
+https://raw.githubusercontent.com/qjw951215-collab/Loon-Rules/main/rules/25-Microsoft.list,policy=Microsoft,tag=25-Microsoft,enabled=true
 https://raw.githubusercontent.com/qjw951215-collab/Loon-Rules/main/rules/27-Proxies.list,policy=Proxies,tag=27-Proxies,enabled=true
 https://raw.githubusercontent.com/qjw951215-collab/Loon-Rules/main/rules/28-Direct.list,policy=🎯Direct,tag=28-Direct,enabled=true
 https://raw.githubusercontent.com/qjw951215-collab/Loon-Rules/main/rules/29-DIRECT.list,policy=DIRECT,tag=29-DIRECT,enabled=true
