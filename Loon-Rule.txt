@@ -11264,7 +11264,6 @@ DOMAIN-SUFFIX,bdppe.net,DIRECT
 DOMAIN-SUFFIX,bdsagslb.com,DIRECT
 DOMAIN-SUFFIX,bdsagslbtest.com,DIRECT
 DOMAIN-SUFFIX,bdtjrcv.com,DIRECT
-DOMAIN-SUFFIX,bdurl.net,DIRECT
 DOMAIN-SUFFIX,bdxiguaimg.com,DIRECT
 DOMAIN-SUFFIX,bdxigualive.com,DIRECT
 DOMAIN-SUFFIX,bdxiguastatic.com,DIRECT
@@ -18753,6 +18752,7 @@ DOMAIN-SUFFIX,alipay.cn,🎯Direct
 DOMAIN-SUFFIX,awtmt.com,🎯Direct
 DOMAIN-SUFFIX,bdatu.com,🎯Direct
 DOMAIN-SUFFIX,bdimg.com,🎯Direct
+DOMAIN-SUFFIX,bdurl.net,🎯Direct
 DOMAIN-SUFFIX,cdn-go.cn,🎯Direct
 DOMAIN-SUFFIX,china.com,🎯Direct
 DOMAIN-SUFFIX,cmbimg.cn,🎯Direct
