@@ -8037,6 +8037,7 @@ DOMAIN,prebid-server-iad6.rubiconproject.com,REJECT
 DOMAIN,prebid-server-perf.rubiconproject.net.akadns.net,REJECT
 DOMAIN,prebid-server-sin1.rubiconproject.com,REJECT
 DOMAIN,prebid-server-sjc4.rubiconproject.com,REJECT
+DOMAIN,prebid-server.connatix.com,REJECT
 DOMAIN,prebid-server.newsbreak.com,REJECT
 DOMAIN,prebid-server.rubiconproject.com,REJECT
 DOMAIN,prebid-server.rubiconproject.net.akadns.net,REJECT
@@ -14212,7 +14213,6 @@ DOMAIN-SUFFIX,senachina.com,DIRECT
 DOMAIN-SUFFIX,sencdn.com,DIRECT
 DOMAIN-SUFFIX,seniverse.com,DIRECT
 DOMAIN-SUFFIX,senlinjimore.com,DIRECT
-DOMAIN-SUFFIX,senmuse.com,DIRECT
 DOMAIN-SUFFIX,sensetime.com,DIRECT
 DOMAIN-SUFFIX,servicewechat.com,DIRECT
 DOMAIN-SUFFIX,sf-airlines.com,DIRECT

@@ -7952,6 +7952,7 @@ DOMAIN,prebid-server-iad6.rubiconproject.com,REJECT
 DOMAIN,prebid-server-perf.rubiconproject.net.akadns.net,REJECT
 DOMAIN,prebid-server-sin1.rubiconproject.com,REJECT
 DOMAIN,prebid-server-sjc4.rubiconproject.com,REJECT
+DOMAIN,prebid-server.connatix.com,REJECT
 DOMAIN,prebid-server.newsbreak.com,REJECT
 DOMAIN,prebid-server.rubiconproject.com,REJECT
 DOMAIN,prebid-server.rubiconproject.net.akadns.net,REJECT
