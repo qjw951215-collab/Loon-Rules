@@ -10362,6 +10362,7 @@ DOMAIN,zx.docin.com,REJECT
 DOMAIN,zyy25t69u.com,REJECT
 DOMAIN,zzfxfz.com,REJECT
 DOMAIN,zzuccikqt.com,REJECT
+DOMAIN-KEYWORD,-reading-ad.qznovelvod.com,REJECT
 
 [URL Rewrite]
 ^https://api\.zhihu\.com/commercial_api/real_time_launch_v2([/?]|$) - reject

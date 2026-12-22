@@ -23,6 +23,10 @@ DOMAIN,ocsp.digicert.com
 apple.extend(line + ',Apple' for line in extra_apple)
 wallet=[l[2:] for l in read('wallet-auto.stoverride') if l.startswith('- DOMAIN')]
 ad=rules('AdBlockLite.sgmodule')
+ad_keywords=[line for line in read('AdBlockLite.sgmodule') if line.startswith('DOMAIN-KEYWORD,')]
+if ad_keywords != ['DOMAIN-KEYWORD,-reading-ad.qznovelvod.com,REJECT']:
+    raise ValueError('Unexpected or missing ad keyword; review before publishing')
+ad.extend(ad_keywords)
 cn=rules('ChinaDirect.sgmodule')
 assert all(l.endswith(',wallet') for l in wallet) and len(wallet)>=26
 assert len(ad)>9000 and all(l.endswith(',REJECT') for l in ad)
@@ -114,6 +118,11 @@ for rule in extra_apple:
 for line in extra:
     host = line.split(',')[1]
     assert match(host) == 'Tiktok', host
+for host in ('v5-reading-ad.qznovelvod.com','v999-zone-reading-ad.qznovelvod.com',
+             'v3-reading-ad.qznovelvod.com.230b2a2545cfa773.queniubg.com'):
+    assert match(host)=='REJECT', host
+for host in ('v5-reading-video.qznovelvod.com','p3-novel-sign.byteimg.com'):
+    assert match(host)!='REJECT', host
 assert match('example.edgesuite.net') == 'Microsoft'
 folder=Path('rules')
 folder.mkdir(exist_ok=True)
