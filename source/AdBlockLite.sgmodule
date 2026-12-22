@@ -793,6 +793,7 @@ DOMAIN,9fcoh811c.com,REJECT
 DOMAIN,9fum.ifeng.com,REJECT
 DOMAIN,9ge9rc85r.com,REJECT
 DOMAIN,9gq160veo.com,REJECT
+DOMAIN,9hjs6w68y.com,REJECT
 DOMAIN,9i5x05ovp7.com,REJECT
 DOMAIN,9j9gc694o4.com,REJECT
 DOMAIN,9jk7puqza.com,REJECT
@@ -5530,6 +5531,8 @@ DOMAIN,diff1.smartadserver.com,REJECT
 DOMAIN,diff2.smartadserver.com,REJECT
 DOMAIN,diff3.smartadserver.com,REJECT
 DOMAIN,diff4.smartadserver.com,REJECT
+DOMAIN,dig.bdurl.net,REJECT
+DOMAIN,dig.zjurl.cn,REJECT
 DOMAIN,digicertwc.rubiconproject.com.edgekey.net,REJECT
 DOMAIN,dingbu.bj.bcebos.com,REJECT
 DOMAIN,diouidlf98.com,REJECT
@@ -7141,6 +7144,8 @@ DOMAIN,log.adtimaserver.vn,REJECT
 DOMAIN,log.outbrain.com,REJECT
 DOMAIN,log.outbrain.org,REJECT
 DOMAIN,log.smaato.net,REJECT
+DOMAIN,log3-applog.fqnovel.com,REJECT
+DOMAIN,log5-applog.fqnovel.com,REJECT
 DOMAIN,logger.torimochi-ad.net,REJECT
 DOMAIN,logging.pw.adn.cloud,REJECT
 DOMAIN,logs.ads.vungle.com,REJECT
@@ -7807,6 +7812,8 @@ DOMAIN,pg308-zmbra.ads.tremorhub.com,REJECT
 DOMAIN,pgdt.gtimg.cn,REJECT
 DOMAIN,pgdt.ugdtimg.com,REJECT
 DOMAIN,pge.unityads.unity3d.com,REJECT
+DOMAIN,pglstatp-toutiao-b.com,REJECT
+DOMAIN,pglstatp-toutiao.com,REJECT
 DOMAIN,ph-ad01.focalink.com,REJECT
 DOMAIN,ph-ad02.focalink.com,REJECT
 DOMAIN,ph-ad03.focalink.com,REJECT
@@ -7931,6 +7938,7 @@ DOMAIN,pptv.cm.admaster.com.cn,REJECT
 DOMAIN,pptv.m.cn.miaozhen.com,REJECT
 DOMAIN,pqurxlh7xk.com,REJECT
 DOMAIN,pr-gmtdmp.mookie1.com,REJECT
+DOMAIN,praisewindow.ugsdk.cn,REJECT
 DOMAIN,prd.ads.aws.fwmrm.net,REJECT
 DOMAIN,pre.ads.justpremium.com,REJECT
 DOMAIN,prebid-a.rubiconproject.com,REJECT
@@ -8574,6 +8582,8 @@ DOMAIN,rtb8.adscience.nl,REJECT
 DOMAIN,rtb9.adscience.nl,REJECT
 DOMAIN,rtdjpmi.com,REJECT
 DOMAIN,rthijnsymshxxi.com,REJECT
+DOMAIN,rtlog3-applog.fqnovel.com,REJECT
+DOMAIN,rtlog5-applog.fqnovel.com,REJECT
 DOMAIN,rua50s4es8.com,REJECT
 DOMAIN,rub-winners-eu-west-1-rtb.adroll.com,REJECT
 DOMAIN,rub-winners-us-east-1-rtb.adroll.com,REJECT
@@ -8593,6 +8603,7 @@ DOMAIN,rwh65noknu.com,REJECT
 DOMAIN,rwhyrlb8r2.com,REJECT
 DOMAIN,rx1iwebx2.com,REJECT
 DOMAIN,rx7pi9v1x.com,REJECT
+DOMAIN,rxdvrdd7t.com,REJECT
 DOMAIN,rxys.cn,REJECT
 DOMAIN,ry7icaih0p.com,REJECT
 DOMAIN,rypebb.icu,REJECT
@@ -10328,6 +10339,7 @@ DOMAIN,zltqrh.icu,REJECT
 DOMAIN,zmdttx.icu,REJECT
 DOMAIN,zmjt3xi8k.com,REJECT
 DOMAIN,zmrzis8ow.com,REJECT
+DOMAIN,zmvntjml7.com,REJECT
 DOMAIN,zmvwfd.icu,REJECT
 DOMAIN,zolcot122t.com,REJECT
 DOMAIN,zonawm.biz.popunder.ru,REJECT
@@ -10362,6 +10374,7 @@ DOMAIN,zyy25t69u.com,REJECT
 DOMAIN,zzfxfz.com,REJECT
 DOMAIN,zzuccikqt.com,REJECT
 DOMAIN-KEYWORD,-reading-ad.qznovelvod.com,REJECT
+DOMAIN-KEYWORD,-ad-sign.byteimg.com,REJECT
 
 [URL Rewrite]
 ^https://api\.zhihu\.com/commercial_api/real_time_launch_v2([/?]|$) - reject
