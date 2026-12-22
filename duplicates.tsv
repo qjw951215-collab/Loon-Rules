@@ -256,6 +256,7 @@ Base	DOMAIN-SUFFIX,ipip.net,🎯Direct	DOMAIN-SUFFIX,ipip.net,DIRECT
 Base	DOMAIN-SUFFIX,kkmh.com,🎯Direct	DOMAIN-SUFFIX,kkmh.com,DIRECT
 Base	DOMAIN-SUFFIX,mgtv.com,🎯Direct	DOMAIN-SUFFIX,mgtv.com,DIRECT
 Base	DOMAIN-SUFFIX,miui.com,🎯Direct	DOMAIN-SUFFIX,miui.com,DIRECT
+Base	DOMAIN-SUFFIX,mubu.com,🎯Direct	DOMAIN-SUFFIX,mubu.com,DIRECT
 Base	DOMAIN-SUFFIX,oppo.com,🎯Direct	DOMAIN-SUFFIX,oppo.com,DIRECT
 Base	DOMAIN-SUFFIX,oray.com,🎯Direct	DOMAIN-SUFFIX,oray.com,DIRECT
 Base	DOMAIN-SUFFIX,oray.net,🎯Direct	DOMAIN-SUFFIX,oray.net,DIRECT
@@ -267,10 +268,12 @@ Base	DOMAIN-SUFFIX,sogo.com,🎯Direct	DOMAIN-SUFFIX,sogo.com,DIRECT
 Base	DOMAIN-SUFFIX,sohu.com,🎯Direct	DOMAIN-SUFFIX,sohu.com,DIRECT
 Base	DOMAIN-SUFFIX,soku.com,🎯Direct	DOMAIN-SUFFIX,soku.com,DIRECT
 Base	DOMAIN-SUFFIX,soso.com,🎯Direct	DOMAIN-SUFFIX,soso.com,DIRECT
+Base	DOMAIN-SUFFIX,v-56.com,🎯Direct	DOMAIN-SUFFIX,v-56.com,DIRECT
 Base	DOMAIN-SUFFIX,vivo.com,🎯Direct	DOMAIN-SUFFIX,vivo.com,DIRECT
 Base	DOMAIN-SUFFIX,yeah.net,🎯Direct	DOMAIN-SUFFIX,yeah.net,DIRECT
 Base	DOMAIN-SUFFIX,zdic.net,🎯Direct	DOMAIN-SUFFIX,zdic.net,DIRECT
 Base	DOMAIN-SUFFIX,10010.com,🎯Direct	DOMAIN-SUFFIX,10010.com,DIRECT
+Base	DOMAIN-SUFFIX,12306.com,🎯Direct	DOMAIN-SUFFIX,12306.com,DIRECT
 Base	DOMAIN-SUFFIX,360os.com,🎯Direct	DOMAIN-SUFFIX,360os.com,DIRECT
 Base	DOMAIN-SUFFIX,51cto.com,🎯Direct	DOMAIN-SUFFIX,51cto.com,DIRECT
 Base	DOMAIN-SUFFIX,8686c.com,🎯Direct	DOMAIN-SUFFIX,8686c.com,DIRECT
@@ -294,9 +297,11 @@ Base	DOMAIN-SUFFIX,docer.com,🎯Direct	DOMAIN-SUFFIX,docer.com,DIRECT
 Base	DOMAIN-SUFFIX,douyu.com,🎯Direct	DOMAIN-SUFFIX,douyu.com,DIRECT
 Base	DOMAIN-SUFFIX,duapp.com,🎯Direct	DOMAIN-SUFFIX,duapp.com,DIRECT
 Base	DOMAIN-SUFFIX,flyme.com,🎯Direct	DOMAIN-SUFFIX,flyme.com,DIRECT
+Base	DOMAIN-SUFFIX,frdic.com,🎯Direct	DOMAIN-SUFFIX,frdic.com,DIRECT
 Base	DOMAIN-SUFFIX,futu5.com,🎯Direct	DOMAIN-SUFFIX,futu5.com,Crypto
 Base	DOMAIN-SUFFIX,gaode.com,🎯Direct	DOMAIN-SUFFIX,gaode.com,DIRECT
 Base	DOMAIN-SUFFIX,gitee.com,🎯Direct	DOMAIN-SUFFIX,gitee.com,DIRECT
+Base	DOMAIN-SUFFIX,godic.net,🎯Direct	DOMAIN-SUFFIX,godic.net,DIRECT
 Base	DOMAIN-SUFFIX,gtimg.com,🎯Direct	DOMAIN-SUFFIX,gtimg.com,DIRECT
 Base	DOMAIN-SUFFIX,hdslb.com,🎯Direct	DOMAIN-SUFFIX,hdslb.com,DIRECT
 Base	DOMAIN-SUFFIX,honor.com,🎯Direct	DOMAIN-SUFFIX,honor.com,DIRECT
@@ -406,8 +411,10 @@ Base	DOMAIN-SUFFIX,mihayo.com,🎯Direct	DOMAIN-SUFFIX,mihayo.com,DIRECT
 Base	DOMAIN-SUFFIX,mihoyo.com,🎯Direct	DOMAIN-SUFFIX,mihoyo.com,DIRECT
 Base	DOMAIN-SUFFIX,mijia.tech,🎯Direct	DOMAIN-SUFFIX,mijia.tech,DIRECT
 Base	DOMAIN-SUFFIX,miwifi.com,🎯Direct	DOMAIN-SUFFIX,miwifi.com,DIRECT
+Base	DOMAIN-SUFFIX,mobike.com,🎯Direct	DOMAIN-SUFFIX,mobike.com,DIRECT
 Base	DOMAIN-SUFFIX,myoppo.com,🎯Direct	DOMAIN-SUFFIX,myoppo.com,DIRECT
 Base	DOMAIN-SUFFIX,ngabbs.com,🎯Direct	DOMAIN-SUFFIX,ngabbs.com,DIRECT
+Base	DOMAIN-SUFFIX,ourdvs.com,🎯Direct	DOMAIN-SUFFIX,ourdvs.com,DIRECT
 Base	DOMAIN-SUFFIX,pchpic.net,🎯Direct	DOMAIN-SUFFIX,pchpic.net,DIRECT
 Base	DOMAIN-SUFFIX,pddpic.com,🎯Direct	DOMAIN-SUFFIX,pddpic.com,DIRECT
 Base	DOMAIN-SUFFIX,pddugc.com,🎯Direct	DOMAIN-SUFFIX,pddugc.com,DIRECT
@@ -419,6 +426,7 @@ Base	DOMAIN-SUFFIX,ppxvod.com,🎯Direct	DOMAIN-SUFFIX,ppxvod.com,DIRECT
 Base	DOMAIN-SUFFIX,pstatp.com,🎯Direct	DOMAIN-SUFFIX,pstatp.com,DIRECT
 Base	DOMAIN-SUFFIX,pubyun.com,🎯Direct	DOMAIN-SUFFIX,pubyun.com,DIRECT
 Base	DOMAIN-SUFFIX,qcloud.com,🎯Direct	DOMAIN-SUFFIX,qcloud.com,DIRECT
+Base	DOMAIN-SUFFIX,qdaily.com,🎯Direct	DOMAIN-SUFFIX,qdaily.com,DIRECT
 Base	DOMAIN-SUFFIX,qh-cdn.com,🎯Direct	DOMAIN-SUFFIX,qh-cdn.com,DIRECT
 Base	DOMAIN-SUFFIX,qhres2.com,🎯Direct	DOMAIN-SUFFIX,qhres2.com,DIRECT
 Base	DOMAIN-SUFFIX,qidian.com,🎯Direct	DOMAIN-SUFFIX,qidian.com,DIRECT
@@ -483,6 +491,7 @@ Base	DOMAIN-SUFFIX,dcarimg.com,🎯Direct	DOMAIN-SUFFIX,dcarimg.com,DIRECT
 Base	DOMAIN-SUFFIX,dcarvod.com,🎯Direct	DOMAIN-SUFFIX,dcarvod.com,DIRECT
 Base	DOMAIN-SUFFIX,dida365.com,🎯Direct	DOMAIN-SUFFIX,dida365.com,DIRECT
 Base	DOMAIN-SUFFIX,douyutv.com,🎯Direct	DOMAIN-SUFFIX,douyutv.com,DIRECT
+Base	DOMAIN-SUFFIX,feiliao.com,🎯Direct	DOMAIN-SUFFIX,feiliao.com,DIRECT
 Base	DOMAIN-SUFFIX,fqnovel.com,🎯Direct	DOMAIN-SUFFIX,fqnovel.com,DIRECT
 Base	DOMAIN-SUFFIX,geetest.com,🎯Direct	DOMAIN-SUFFIX,geetest.com,DIRECT
 Base	DOMAIN-SUFFIX,gifshow.com,🎯Direct	DOMAIN-SUFFIX,gifshow.com,DIRECT
@@ -496,6 +505,7 @@ Base	DOMAIN-SUFFIX,hongxiu.com,🎯Direct	DOMAIN-SUFFIX,hongxiu.com,DIRECT
 Base	DOMAIN-SUFFIX,huoshan.com,🎯Direct	DOMAIN-SUFFIX,huoshan.com,DIRECT
 Base	DOMAIN-SUFFIX,ialicdn.com,🎯Direct	DOMAIN-SUFFIX,ialicdn.com,DIRECT
 Base	DOMAIN-SUFFIX,idqqimg.com,🎯Direct	DOMAIN-SUFFIX,idqqimg.com,DIRECT
+Base	DOMAIN-SUFFIX,igamecj.com,🎯Direct	DOMAIN-SUFFIX,igamecj.com,DIRECT
 Base	DOMAIN-SUFFIX,jdcache.com,🎯Direct	DOMAIN-SUFFIX,jdcache.com,DIRECT
 Base	DOMAIN-SUFFIX,jdcloud.com,🎯Direct	DOMAIN-SUFFIX,jdcloud.com,DIRECT
 Base	DOMAIN-SUFFIX,jianshu.com,🎯Direct	DOMAIN-SUFFIX,jianshu.com,DIRECT
@@ -575,11 +585,13 @@ Base	DOMAIN-SUFFIX,msstatic.com,🎯Direct	DOMAIN-SUFFIX,msstatic.com,DIRECT
 Base	DOMAIN-SUFFIX,myalicdn.com,🎯Direct	DOMAIN-SUFFIX,myalicdn.com,DIRECT
 Base	DOMAIN-SUFFIX,pingwest.com,🎯Direct	DOMAIN-SUFFIX,pingwest.com,DIRECT
 Base	DOMAIN-SUFFIX,qhstatic.com,🎯Direct	DOMAIN-SUFFIX,qhstatic.com,DIRECT
+Base	DOMAIN-SUFFIX,qhupdate.com,🎯Direct	DOMAIN-SUFFIX,qhupdate.com,DIRECT
 Base	DOMAIN-SUFFIX,qichacha.com,🎯Direct	DOMAIN-SUFFIX,qichacha.com,DIRECT
 Base	DOMAIN-SUFFIX,qlivecdn.com,🎯Direct	DOMAIN-SUFFIX,qlivecdn.com,DIRECT
 Base	DOMAIN-SUFFIX,ruguoapp.com,🎯Direct	DOMAIN-SUFFIX,ruguoapp.com,DIRECT
 Base	DOMAIN-SUFFIX,shyhhema.com,🎯Direct	DOMAIN-SUFFIX,shyhhema.com,DIRECT
 Base	DOMAIN-SUFFIX,sinaedge.com,🎯Direct	DOMAIN-SUFFIX,sinaedge.com,DIRECT
+Base	DOMAIN-SUFFIX,sohu-inc.com,🎯Direct	DOMAIN-SUFFIX,sohu-inc.com,DIRECT
 Base	DOMAIN-SUFFIX,tcdnlive.com,🎯Direct	DOMAIN-SUFFIX,tcdnlive.com,DIRECT
 Base	DOMAIN-SUFFIX,unionpay.com,🎯Direct	DOMAIN-SUFFIX,unionpay.com,DIRECT
 Base	DOMAIN-SUFFIX,veryzhun.com,🎯Direct	DOMAIN-SUFFIX,veryzhun.com,DIRECT
@@ -603,6 +615,7 @@ Base	DOMAIN-SUFFIX,bytecdntp.com,🎯Direct	DOMAIN-SUFFIX,bytecdntp.com,DIRECT
 Base	DOMAIN-SUFFIX,bytedance.com,🎯Direct	DOMAIN-SUFFIX,bytedance.com,DIRECT
 Base	DOMAIN-SUFFIX,bytegoofy.com,🎯Direct	DOMAIN-SUFFIX,bytegoofy.com,DIRECT
 Base	DOMAIN-SUFFIX,caiyuncdn.com,🎯Direct	DOMAIN-SUFFIX,caiyuncdn.com,DIRECT
+Base	DOMAIN-SUFFIX,camera360.com,🎯Direct	DOMAIN-SUFFIX,camera360.com,DIRECT
 Base	DOMAIN-SUFFIX,chaoxingv.com,🎯Direct	DOMAIN-SUFFIX,chaoxingv.com,DIRECT
 Base	DOMAIN-SUFFIX,chinalive.com,🎯Direct	DOMAIN-SUFFIX,chinalive.com,DIRECT
 Base	DOMAIN-SUFFIX,didialift.com,🎯Direct	DOMAIN-SUFFIX,didialift.com,DIRECT
@@ -644,6 +657,7 @@ Base	DOMAIN-SUFFIX,xinhuanet.com,🎯Direct	DOMAIN-SUFFIX,xinhuanet.com,DIRECT
 Base	DOMAIN-SUFFIX,yangkeduo.com,🎯Direct	DOMAIN-SUFFIX,yangkeduo.com,DIRECT
 Base	DOMAIN-SUFFIX,youzanyun.com,🎯Direct	DOMAIN-SUFFIX,youzanyun.com,DIRECT
 Base	DOMAIN-SUFFIX,zuoyebang.com,🎯Direct	DOMAIN-SUFFIX,zuoyebang.com,DIRECT
+Base	DOMAIN-SUFFIX,air-matters.io,🎯Direct	DOMAIN-SUFFIX,air-matters.io,DIRECT
 Base	DOMAIN-SUFFIX,alibabadns.com,🎯Direct	DOMAIN-SUFFIX,alibabadns.com,DIRECT
 Base	DOMAIN-SUFFIX,bilicomics.com,🎯Direct	DOMAIN-SUFFIX,bilicomics.com,DIRECT
 Base	DOMAIN-SUFFIX,bosszhipin.com,🎯Direct	DOMAIN-SUFFIX,bosszhipin.com,DIRECT
@@ -652,6 +666,7 @@ Base	DOMAIN-SUFFIX,camscanner.com,🎯Direct	DOMAIN-SUFFIX,camscanner.com,DIRECT
 Base	DOMAIN-SUFFIX,cmpassport.com,🎯Direct	DOMAIN-SUFFIX,cmpassport.com,DIRECT
 Base	DOMAIN-SUFFIX,dbankcloud.com,🎯Direct	DOMAIN-SUFFIX,dbankcloud.com,DIRECT
 Base	DOMAIN-SUFFIX,dcarstatic.com,🎯Direct	DOMAIN-SUFFIX,dcarstatic.com,DIRECT
+Base	DOMAIN-SUFFIX,didiglobal.com,🎯Direct	DOMAIN-SUFFIX,didiglobal.com,DIRECT
 Base	DOMAIN-SUFFIX,didistatic.com,🎯Direct	DOMAIN-SUFFIX,didistatic.com,DIRECT
 Base	DOMAIN-SUFFIX,edge-byted.com,🎯Direct	DOMAIN-SUFFIX,edge-byted.com,DIRECT
 Base	DOMAIN-SUFFIX,fqnovelpic.com,🎯Direct	DOMAIN-SUFFIX,fqnovelpic.com,DIRECT
