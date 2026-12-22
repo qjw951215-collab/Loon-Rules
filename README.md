@@ -23,6 +23,25 @@
 
 每日同步 [TikTok.srmodule](https://github.com/qjw951215-collab/shadowrocket-tiktok/blob/main/TikTok.srmodule) 的域名规则，合并基础列表并去重。出口由 Loon 的 `Tiktok` 组选择。
 
+## 国内直连补充
+
+[ChinaExtra.list](source/ChinaExtra.list) 是独立维护的域名快照。首次加入 197 个域名，覆盖深圳本地服务、出行、办公、生活消费等。每日构建会重新检查冲突，保留原有 06-DIRECT 地址。更新远程列表时请保留 01-AI、04-Apple 和 05-REJECT 在 06-DIRECT 前。使用本地规则时重新载入 [Loon-Rule.txt](Loon-Rule.txt)。
+
+补充清单只接受具体域名后缀。候选同时见于 MetaCubeX cn 和 Loyalsoldier direct，并通过下列服务清单交叉筛选。排除两份海外清单中出现的域名、共享出口和其他策略占用的域名。来源之间可能共享上游。此次使用的快照如下，后续不会直接导入这些仓库的全部新条目。
+
+| 参考清单 | Git blob 版本 |
+| --- | --- |
+| [felixonmars / accelerated-domains.china.conf](https://github.com/felixonmars/dnsmasq-china-list/blob/master/accelerated-domains.china.conf) | `89f7a5b626a96625eeb1ea446eb53f831075530a` |
+| [MetaCubeX / geolocation-cn.list](https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/geolocation-cn.list) | `7128e2e81fd7756b90d072cf422698ffb844a5fb` |
+| [blackmatrix7 / China_Domain.txt](https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/China/China_Domain.txt) | `4417f333c5483f4788cb51b499d05d36db68fa87` |
+| [ACL4SSR / ChinaDomain.list](https://github.com/ACL4SSR/ACL4SSR/blob/master/Clash/ChinaDomain.list) | `96acf6ff589080dbba161723cd4e0ae5282c101e` |
+| [MetaCubeX / cn.list](https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/cn.list) | `d2745f0896ec2d861ffefd9afa1a83d1a4dd1d7f` |
+| [Loyalsoldier / direct.txt](https://github.com/Loyalsoldier/surge-rules/blob/release/direct.txt) | `bfaf1c143bd8190b4fb73b86bbfdac6102a38e83` |
+| [MetaCubeX / geolocation-!cn.list](https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/geolocation-!cn.list) | `79419978d07cc592a48e30d01d3e493290b088d5` |
+| [Loyalsoldier / proxy.txt](https://github.com/Loyalsoldier/surge-rules/blob/release/proxy.txt) | `a95ee94674b40e0c341e15150b0e63c1dfda1a43` |
+
+构建会跳过与专用规则冲突的补充域名，并检查两组 AI 域名和 Siri、ChatGPT 代表主机的首条匹配。AI 检查失败时停止发布。仅验证规则匹配，设备上的 DNS、插件、节点和系统服务仍需以连接记录为准。
+
 ## 来源与匹配顺序
 
 - [Shadowrocket-AI](https://github.com/qjw951215-collab/Shadowrocket-AI/tree/8a762e276b63aaef06ce6ec98130d06ed64628b3)

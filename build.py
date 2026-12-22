@@ -54,6 +54,41 @@ extra = [s.rsplit(',', 1)[0] for s in entries]
 assert 'DOMAIN-SUFFIX,tiktok.com' in extra
 assert all(re.fullmatch(r'DOMAIN(?:-SUFFIX)?,[a-z0-9.-]+', line) for line in extra)
 rows[pos:pos] = list(dict.fromkeys([line + ',Tiktok' for line in extra] + tiktok))
+# Insert reviewed domestic suffixes at the end of 06-DIRECT only.
+# Resolve overlaps against the complete routing table, including 11-AI.
+def parents(host):
+    parts=host.split('.')
+    return {'.'.join(parts[i:]) for i in range(len(parts))}
+
+reserved=set()
+keywords=set()
+ai_checks=set()
+for line in rows[:-1]:
+    kind,host,policy,*_=line.split(',')
+    if kind=='DOMAIN-KEYWORD':
+        keywords.add(host)
+    if kind not in ('DOMAIN','DOMAIN-SUFFIX'):
+        continue
+    reserved.add(host)
+    if policy not in ('DIRECT','REJECT'):
+        reserved.update(x for x in parents(host) if "." in x)
+    if policy=='AI':
+        ai_checks.add(host)
+        if kind=='DOMAIN-SUFFIX':
+            ai_checks.add('probe.'+host)
+protected=set('apple icloud siri openai chatgpt oaistatic oaiusercontent cloudflare fastly akamai apple-dns aaplimg mzstatic livekit auth0 workos statsig'.split())
+supplement=[]
+for host in read('ChinaExtra.list'):
+    if not re.fullmatch(r'[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?[.][a-z]{2,12}',host):
+        raise ValueError('Invalid domestic hostname: '+host)
+    if parents(host)&reserved or any(k in host for k in keywords|protected):
+        continue
+    supplement.append('DOMAIN-SUFFIX,'+host+',DIRECT')
+    reserved.add(host)
+start=next(i for i,rule in enumerate(rows) if rule.endswith(',DIRECT'))
+end=next(i for i in range(start,len(rows)) if not rows[i].endswith(',DIRECT'))
+rows[end:end]=supplement
+print('Domestic additions:',len(supplement))
 assert rows[-1]=='FINAL,✈️Final'
 write('Loon-Rule.txt',['[Rule]']+rows)
 write('duplicates.tsv',report)
@@ -66,6 +101,14 @@ for host,p in [('guzzoni.apple.com','AI'),('mask-api.icloud.com','AI'),('chatgpt
     assert match(host)==p,(host,match(host))
 for host in ('apple-relay.apple.com', 'apple-relay.cloudflare.com', 'apple-relay.fastly-edge.com', 'cp4.cloudflare.com', 'test.smoot.apple.com', 'api.openai.com'):
     assert match(host) == 'AI', host
+ai_checks.update(('guzzoni.apple.com','api-siri-prod.apple.com','mask-api.icloud.com',
+                  'gateway.icloud.com','api.openai.com','chatgpt.com','auth.openai.com',
+                  'chat.openai.com','cdn.oaistatic.com','files.oaiusercontent.com',
+                  'challenges.cloudflare.com','chatgpt.livekit.cloud'))
+for host in sorted(ai_checks):
+    if match(host)!='AI':
+        raise ValueError('AI route changed: '+host)
+print('AI hosts verified:',len(ai_checks))
 for rule in extra_apple:
     assert match(rule.split(',')[1]) == 'Apple', rule
 for line in extra:
