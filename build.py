@@ -24,7 +24,11 @@ apple.extend(line + ',Apple' for line in extra_apple)
 wallet=[l[2:] for l in read('wallet-auto.stoverride') if l.startswith('- DOMAIN')]
 ad=rules('AdBlockLite.sgmodule')
 ad_keywords=[line for line in read('AdBlockLite.sgmodule') if line.startswith('DOMAIN-KEYWORD,')]
-if ad_keywords != ['DOMAIN-KEYWORD,-reading-ad.qznovelvod.com,REJECT']:
+# Allow only these reviewed, narrow ad families. Accept the old list during
+# the upstream rollout; unknown keyword rules still stop publication.
+reading_ad = 'DOMAIN-KEYWORD,-reading-ad.qznovelvod.com,REJECT'
+sign_ad = 'DOMAIN-KEYWORD,-ad-sign.byteimg.com,REJECT'
+if ad_keywords not in ([reading_ad], [reading_ad, sign_ad]):
     raise ValueError('Unexpected or missing ad keyword; review before publishing')
 ad.extend(ad_keywords)
 cn=rules('ChinaDirect.sgmodule')
@@ -121,7 +125,14 @@ for line in extra:
 for host in ('v5-reading-ad.qznovelvod.com','v999-zone-reading-ad.qznovelvod.com',
              'v3-reading-ad.qznovelvod.com.230b2a2545cfa773.queniubg.com'):
     assert match(host)=='REJECT', host
-for host in ('v5-reading-video.qznovelvod.com','p3-novel-sign.byteimg.com'):
+if sign_ad in ad_keywords:
+    for host in ('p6-ad-sign.byteimg.com','p99-ad-sign.byteimg.com',
+                 'p9-ad-sign.byteimg.com.edge.example.net'):
+        assert match(host) == 'REJECT', host
+for host in ('v5-reading-video.qznovelvod.com','p3-novel-sign.byteimg.com',
+             'p99-novel-sign.byteimg.com','is.snssdk.com',
+             'api3-normal-sinfonlinea.fqnovel.com',
+             'api5-normal-sinfonlinea.fqnovel.com'):
     assert match(host)!='REJECT', host
 assert match('example.edgesuite.net') == 'Microsoft'
 folder=Path('rules')
