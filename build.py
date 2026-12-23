@@ -1,5 +1,6 @@
 from pathlib import Path
 from itertools import groupby
+from fnmatch import fnmatchcase
 import re,os
 os.chdir(Path(__file__).resolve().parent)
 def read(f):return (Path('source')/f).read_text().splitlines()
@@ -31,6 +32,11 @@ sign_ad = 'DOMAIN-KEYWORD,-ad-sign.byteimg.com,REJECT'
 if ad_keywords not in ([reading_ad], [reading_ad, sign_ad]):
     raise ValueError('Unexpected or missing ad keyword; review before publishing')
 ad.extend(ad_keywords)
+# Restrict rotating names to the observed ad labels on shared platforms.
+# Use only * and ? so Stash and Mihomo can consume the same list.
+drama_patterns = ('v*-reading-ad.dizgslb.com', 'ads3-normal-*.zijieapi.com',
+                  'ads5-normal-*.zijieapi.com', 'pangolin-??.snssdk.com')
+ad.extend('DOMAIN-WILDCARD,' + pattern + ',REJECT' for pattern in drama_patterns)
 cn=rules('ChinaDirect.sgmodule')
 assert all(l.endswith(',wallet') for l in wallet) and len(wallet)>=26
 assert len(ad)>9000 and all(l.endswith(',REJECT') for l in ad)
@@ -104,7 +110,11 @@ write('Add-Group.txt',['wallet = select,ALL_Filter'])
 def match(host):
     for l in rows[:-1]:
         t,k,p,*_=l.split(',')
-        if (t=='DOMAIN' and host==k) or (t=='DOMAIN-SUFFIX' and (host==k or host.endswith('.'+k))) or (t=='DOMAIN-KEYWORD' and k in host):return p
+        if ((t=='DOMAIN' and host==k)
+                or (t=='DOMAIN-SUFFIX' and (host==k or host.endswith('.'+k)))
+                or (t=='DOMAIN-KEYWORD' and k in host)
+                or (t=='DOMAIN-WILDCARD' and fnmatchcase(host,k))):
+            return p
 for host,p in [('guzzoni.apple.com','AI'),('mask-api.icloud.com','AI'),('chatgpt.com','AI'),('www.apple.com','Apple'),('push.apple.com','Proxies'),('krak.app','wallet'),('api.bybit.com','wallet'),('bitkeep.io','wallet'),('www.baidu.com','DIRECT'),('003store.com','REJECT')]:
     assert match(host)==p,(host,match(host))
 # Exercise the wallet provider before Crypto, domestic and ad rules.
@@ -151,6 +161,17 @@ for host in ('open.e.kuaishou.com', 'open.e.kuaishou.cn', 'api.iegadp.qq.com',
 for host in ('gecko.snssdk.com', 'www.kuaishou.com', 'foo.notadkwai.com',
              'api3-normal.zijieapi.com', 'v9-reading-video.qznovelvod.com',
              'p6-novel-sign.byteimg.com', 'example.gtimg.cn'):
+    assert match(host) != 'REJECT', host
+# Include synthetic rotation probes and neighboring legitimate host names.
+for host in ('v5-se-sjy-daily-reading-ad.dizgslb.com','v99-other-reading-ad.dizgslb.com',
+             'ads3-normal-test.zijieapi.com','ads5-normal-test.zijieapi.com',
+             'pangolin-zz.snssdk.com','ads3-normal-hl.zijieapi.com.w.cdngslb.com',
+             'gromore.pangolin-sdk-toutiao.com.bytedns1.com','api.e.kuaishou.com'):
+    assert match(host) == 'REJECT', (host, match(host))
+for host in ('v5-se-sjy-daily-reading-video.dizgslb.com','dizgslb.com',
+             'api5-normal-test.zijieapi.com','ads3-normal-test.zijieapi.com.example.net',
+             'pangolin-zz.snssdk.com.example.net','is-lq.snssdk.com','security.snssdk.com',
+             'image.w.cdngslb.com','static.bytedns1.com','p6-novel-sign.byteimg.com.w.kunluncan.com'):
     assert match(host) != 'REJECT', host
 assert match('example.edgesuite.net') == 'Microsoft'
 folder=Path('rules')

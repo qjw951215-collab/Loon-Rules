@@ -17,6 +17,12 @@
 
 普通 Apple 服务及推送直连时，仅把 03-Proxies 和 04-Apple 的 policy 设为 DIRECT，保留 01-AI 在前及 27-Proxies 原策略。04-Apple 另含 [Apple 网络清单](https://support.apple.com/en-us/101555) 中的税务验证、教育上传、管理图标和三个 DigiCert 证书验证域名。第三方域名规则也会影响其他应用对这些主机的访问。
 
+## 短剧插播
+
+远程配置直接更新已有的 [05-REJECT](rules/05-REJECT.list)，让它排在 06-DIRECT 前面。手动粘贴的本地规则需重新载入 [Loon-Rule.txt](Loon-Rule.txt) 的规则段。两种方式都不需要新增插件或信任证书。
+
+共用清单收录广告视频和广告 SDK 的精确别名。Loon 另外用四条通配规则匹配 `dizgslb.com` 上标有 `-reading-ad` 的视频主机、`ads3-normal-` 和 `ads5-normal-` 开头的字节广告线路，以及穿山甲的两字符线路名。构建时检查广告会被拒绝，并验证正片、封面和设备注册样例未被误拦。广告和正片共用接口、提前缓存的内容及应用内倒计时仍可能出现。依赖激励视频的功能可能受影响。
+
 ## TikTok 分流
 
 复用原有的 `Tiktok` 策略组。远程配置请将 [26-Tiktok](rules/26-Tiktok.list) 放在 25-Microsoft 前面，避免 Microsoft 的 edgesuite.net 规则先匹配 TikTok 视频域名。已有订阅请手动调整顺序并更新列表。本地配置重新导入 [Rule] 段即可。
