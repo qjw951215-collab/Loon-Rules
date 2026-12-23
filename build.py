@@ -142,6 +142,16 @@ for host in ('v5-reading-video.qznovelvod.com','p3-novel-sign.byteimg.com',
              'api3-normal-sinfonlinea.fqnovel.com',
              'api5-normal-sinfonlinea.fqnovel.com'):
     assert match(host)!='REJECT', host
+# New SDK hosts must be rejected before any broad domestic direct match.
+for host in ('open.e.kuaishou.com', 'open.e.kuaishou.cn', 'api.iegadp.qq.com',
+             'lf99-ad-union-sdk.pglstatp-toutiao.com', 'v70.adkwai.com',
+             'api-access.pangolin-sdk-toutiao3.com', 'test.pgdt.gtimg.cn',
+             'test.wmzfylgdsz.com'):
+    assert match(host) == 'REJECT', (host, match(host))
+for host in ('gecko.snssdk.com', 'www.kuaishou.com', 'foo.notadkwai.com',
+             'api3-normal.zijieapi.com', 'v9-reading-video.qznovelvod.com',
+             'p6-novel-sign.byteimg.com', 'example.gtimg.cn'):
+    assert match(host) != 'REJECT', host
 assert match('example.edgesuite.net') == 'Microsoft'
 folder=Path('rules')
 folder.mkdir(exist_ok=True)
