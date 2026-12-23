@@ -27,6 +27,22 @@ rules:
 - DOMAIN-SUFFIX,bitkeep.org,wallet
 - DOMAIN-SUFFIX,bitkeep.io,wallet
 - DOMAIN-SUFFIX,bitgetimg.com,wallet
+- DOMAIN-SUFFIX,bgwapi.io,wallet
+- DOMAIN-SUFFIX,bitkeep.vip,wallet
+- DOMAIN-SUFFIX,bitgetwallet.io,wallet
+- DOMAIN-SUFFIX,bybit.tr,wallet
+- DOMAIN-SUFFIX,bybit.kz,wallet
+- DOMAIN-SUFFIX,bybitgeorgia.ge,wallet
+- DOMAIN-SUFFIX,bybit.ae,wallet
+- DOMAIN-SUFFIX,bybit.id,wallet
+- DOMAIN,bkcode.vip,wallet
+- DOMAIN,newshare.bwb.global,wallet
+- DOMAIN,static.bgbstatic.com,wallet
+- DOMAIN,web3.bitget.site,wallet
+- DOMAIN,dt0q2gt1jpyrq.cloudfront.net,wallet
+- DOMAIN,bybit.onelink.me,wallet
+- DOMAIN,payward.com,wallet
+- DOMAIN,www.payward.com,wallet
 proxy-groups:
 - name: wallet
   type: select
