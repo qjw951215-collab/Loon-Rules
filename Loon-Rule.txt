@@ -4369,6 +4369,7 @@ DOMAIN,af-ad.co.uk,REJECT
 DOMAIN,af1tsjdta.com,REJECT
 DOMAIN,aff.adflex.vn,REJECT
 DOMAIN,affection28.top,REJECT
+DOMAIN,afkfolvy.cn,REJECT
 DOMAIN,afp.adchina.com,REJECT
 DOMAIN,afp.chinanews.com,REJECT
 DOMAIN,afs.ero-advertising.com,REJECT
