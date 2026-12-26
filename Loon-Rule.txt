@@ -928,6 +928,7 @@ DOMAIN,9v7sbm9zc.com,REJECT
 DOMAIN,9vmbje748.com,REJECT
 DOMAIN,9wkvbvm90.com,REJECT
 DOMAIN,9xxne23lm.com,REJECT
+DOMAIN,9xya5lr3o.com,REJECT
 DOMAIN,9z6p1shhsh.top,REJECT
 DOMAIN,a-ad.adwo.com,REJECT
 DOMAIN,a-ads.com,REJECT
@@ -5095,6 +5096,7 @@ DOMAIN,c2s.startappnetwork.com,REJECT
 DOMAIN,c2shb.ssp.yahoo.com,REJECT
 DOMAIN,c2vodqlmy.com,REJECT
 DOMAIN,c2y82fkyv.com,REJECT
+DOMAIN,c3.gdt.qq.com,REJECT
 DOMAIN,c3.taboola.com,REJECT
 DOMAIN,c3mldou51.com,REJECT
 DOMAIN,c3mx41iik.com,REJECT
@@ -8274,6 +8276,7 @@ DOMAIN,pvjuzdikhrbblo.com,REJECT
 DOMAIN,pwdh28pof.com,REJECT
 DOMAIN,pwr-ads.com,REJECT
 DOMAIN,pwzrfznosfblpi.com,REJECT
+DOMAIN,px-adx.geo2.op-mobile.opera.com,REJECT
 DOMAIN,px.ads.linkedin.com,REJECT
 DOMAIN,px.moatads.com,REJECT
 DOMAIN,px017w0r62.com,REJECT
@@ -9859,6 +9862,7 @@ DOMAIN,update.wtag.adaptv.advertising.com,REJECT
 DOMAIN,upk8rvnck.com,REJECT
 DOMAIN,upload.adtech.fr,REJECT
 DOMAIN,upload.adtech.us,REJECT
+DOMAIN,uqcdn-ad.com,REJECT
 DOMAIN,uqtwyajmw.com,REJECT
 DOMAIN,us-ads.openx.net,REJECT
 DOMAIN,us-central.load.exelator.com,REJECT
