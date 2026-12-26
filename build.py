@@ -120,9 +120,9 @@ for host,p in [('guzzoni.apple.com','AI'),('mask-api.icloud.com','AI'),('chatgpt
 # Exercise the wallet provider before Crypto, domestic and ad rules.
 for host in ('bopenapi.bgwapi.io', 'cdn.bitkeep.vip', 'newshare.bwb.global',
              'api.bybit.kz', 'stream.bybit.tr', 'bybit.onelink.me',
-             'id.kraken.com', 'm.krak.app', 'support.krak.app', 'www.payward.com'):
+             'id.kraken.com', 'm.krak.app', 'support.krak.app', 'www.payward.com', 'test.sub.payward.com'):
     assert match(host) == 'wallet', (host, match(host))
-for host in ('other.onelink.me', 'other.cloudfront.net', 'other.payward.com',
+for host in ('other.onelink.me', 'other.cloudfront.net', 'notpayward.com', 'payward.com.example.org',
              'krak.app.example.org', 'notbybit.com'):
     assert match(host) != 'wallet', host
 for host in ('apple-relay.apple.com', 'apple-relay.cloudflare.com', 'apple-relay.fastly-edge.com', 'cp4.cloudflare.com', 'test.smoot.apple.com', 'api.openai.com'):

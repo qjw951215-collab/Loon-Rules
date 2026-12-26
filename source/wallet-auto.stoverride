@@ -41,8 +41,7 @@ rules:
 - DOMAIN,web3.bitget.site,wallet
 - DOMAIN,dt0q2gt1jpyrq.cloudfront.net,wallet
 - DOMAIN,bybit.onelink.me,wallet
-- DOMAIN,payward.com,wallet
-- DOMAIN,www.payward.com,wallet
+- DOMAIN-SUFFIX,payward.com,wallet
 proxy-groups:
 - name: wallet
   type: select

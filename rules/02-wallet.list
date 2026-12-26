@@ -38,5 +38,4 @@ DOMAIN,static.bgbstatic.com
 DOMAIN,web3.bitget.site
 DOMAIN,dt0q2gt1jpyrq.cloudfront.net
 DOMAIN,bybit.onelink.me
-DOMAIN,payward.com
-DOMAIN,www.payward.com
+DOMAIN-SUFFIX,payward.com

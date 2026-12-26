@@ -74,8 +74,7 @@ DOMAIN,static.bgbstatic.com,wallet
 DOMAIN,web3.bitget.site,wallet
 DOMAIN,dt0q2gt1jpyrq.cloudfront.net,wallet
 DOMAIN,bybit.onelink.me,wallet
-DOMAIN,payward.com,wallet
-DOMAIN,www.payward.com,wallet
+DOMAIN-SUFFIX,payward.com,wallet
 DOMAIN-SUFFIX,push.apple.com,Proxies
 DOMAIN-SUFFIX,apple.com,Apple
 DOMAIN-SUFFIX,apple.com.cn,Apple
