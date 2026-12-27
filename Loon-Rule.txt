@@ -4369,7 +4369,6 @@ DOMAIN,af-ad.co.uk,REJECT
 DOMAIN,af1tsjdta.com,REJECT
 DOMAIN,aff.adflex.vn,REJECT
 DOMAIN,affection28.top,REJECT
-DOMAIN,afkfolvy.cn,REJECT
 DOMAIN,afp.adchina.com,REJECT
 DOMAIN,afp.chinanews.com,REJECT
 DOMAIN,afs.ero-advertising.com,REJECT
@@ -6540,6 +6539,7 @@ DOMAIN,hfparjrmndbvta.com,REJECT
 DOMAIN,hfr8l4ebdt.com,REJECT
 DOMAIN,hh.jiankang.com,REJECT
 DOMAIN,hh0vv1yh7i.com,REJECT
+DOMAIN,hhv2yvch1v.com,REJECT
 DOMAIN,hi.xiunm.cn,REJECT
 DOMAIN,hi2pv3e9pr.com,REJECT
 DOMAIN,hi6uqvisz9.com,REJECT
@@ -6897,6 +6897,7 @@ DOMAIN,iqqwi8tyq1.com,REJECT
 DOMAIN,iqzn-useast.adnxs.com,REJECT
 DOMAIN,ir-ca.amazon-adsystem.com,REJECT
 DOMAIN,ir-de.amazon-adsystem.com,REJECT
+DOMAIN,ir-es.amazon-adsystem.com,REJECT
 DOMAIN,ir-fr.amazon-adsystem.com,REJECT
 DOMAIN,ir-in.amazon-adsystem.com,REJECT
 DOMAIN,ir-it.amazon-adsystem.com,REJECT
@@ -7613,6 +7614,7 @@ DOMAIN,myunion1.qm120.com,REJECT
 DOMAIN,myunion1.tupians.com,REJECT
 DOMAIN,myvpn.inmobi.com,REJECT
 DOMAIN,mzb60mu3z7.com,REJECT
+DOMAIN,mzt92iv8dt.com,REJECT
 DOMAIN,mzzueflt.com,REJECT
 DOMAIN,n.ad-back.net,REJECT
 DOMAIN,n.ads1-adnow.com,REJECT
@@ -7785,6 +7787,7 @@ DOMAIN,ofkccsp35i.com,REJECT
 DOMAIN,ofmxtlbgqp.com,REJECT
 DOMAIN,ogpdgve4v.com,REJECT
 DOMAIN,oh4jvaxpas.com,REJECT
+DOMAIN,oibpawormg.com,REJECT
 DOMAIN,oit9wnhrp.com,REJECT
 DOMAIN,ojobjjol7.com,REJECT
 DOMAIN,okeeblr.com,REJECT
@@ -9206,6 +9209,7 @@ DOMAIN,slckg-kqe2e.ads.tremorhub.com,REJECT
 DOMAIN,slckg-lyoc5.ads.tremorhub.com,REJECT
 DOMAIN,slckg-nugvu.ads.tremorhub.com,REJECT
 DOMAIN,slckg-qrmhc.ads.tremorhub.com,REJECT
+DOMAIN,slm8e8bqh.com,REJECT
 DOMAIN,slprwfs5k.com,REJECT
 DOMAIN,sm.domob.cn,REJECT
 DOMAIN,smaato.net,REJECT
@@ -9786,6 +9790,7 @@ DOMAIN,u4h8saw19.com,REJECT
 DOMAIN,u4q3l5ksmw.com,REJECT
 DOMAIN,u4y8boveo.com,REJECT
 DOMAIN,u55011.com,REJECT
+DOMAIN,u6gfrh3p5.com,REJECT
 DOMAIN,u7lb6db41.com,REJECT
 DOMAIN,u8jlui323.com,REJECT
 DOMAIN,ua-myfitnesspal.adsbynimbus.com,REJECT
@@ -9949,6 +9954,7 @@ DOMAIN,v1.phb123.com,REJECT
 DOMAIN,v1.wphonelife.com,REJECT
 DOMAIN,v11-reading-ad.qznovelvod.com,REJECT
 DOMAIN,v13-reading-ad.qznovelvod.com,REJECT
+DOMAIN,v15j7fju9.com,REJECT
 DOMAIN,v16-ad.byteoversea.com,REJECT
 DOMAIN,v2-ad.video.yximgs.com,REJECT
 DOMAIN,v2-lm.adukwai.com,REJECT
@@ -10491,6 +10497,7 @@ DOMAIN,xn--adspace-kvg.ero-advertising.com,REJECT
 DOMAIN,xnemz1rc5j.com,REJECT
 DOMAIN,xnnz4zl7q.com,REJECT
 DOMAIN,xo60kab7yv.com,REJECT
+DOMAIN,xoafgponwe.icu,REJECT
 DOMAIN,xoom-ads.com,REJECT
 DOMAIN,xopldz.icu,REJECT
 DOMAIN,xoqloz3tk.com,REJECT
