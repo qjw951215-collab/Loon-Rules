@@ -2830,6 +2830,7 @@ DOMAIN,ads.intellidoctor.ai
 DOMAIN,ads.intentiq.com
 DOMAIN,ads.interfax.ru
 DOMAIN,ads.intergi.com
+DOMAIN,ads.internalnews.hitachienergy.com
 DOMAIN,ads.internic.co.il
 DOMAIN,ads.inven.co.kr
 DOMAIN,ads.investingchannel.com
@@ -4019,6 +4020,7 @@ DOMAIN,adtarget.fcbarcelona.cn
 DOMAIN,adtarget.fcbarcelona.co.de
 DOMAIN,adtarget.fcbarcelona.co.it
 DOMAIN,adtarget.fcbarcelona.com
+DOMAIN,adtarget.fcbarcelona.com.ru
 DOMAIN,adtarget.fcbarcelona.es
 DOMAIN,adtarget.fcbarcelona.fr
 DOMAIN,adtarget.fcbarcelona.jp
@@ -4423,7 +4425,6 @@ DOMAIN,api.adfalcon.com
 DOMAIN,api.adfurikun.jp
 DOMAIN,api.adnet.mob.com
 DOMAIN,api.ads.newsdigest.jp
-DOMAIN,api.ads.qapla.it
 DOMAIN,api.ads.watchabc.go.com
 DOMAIN,api.ads.yahoo.com
 DOMAIN,api.adsymptotic.com
@@ -5226,7 +5227,9 @@ DOMAIN,click-rtb2-apac.affinity.net
 DOMAIN,click-rtb2-eu.affinity.net
 DOMAIN,click-rtb2-eu.branchdsp.io
 DOMAIN,click-rtb2-useast.affinity.net
+DOMAIN,click-rtb2-useast.branchdsp.io
 DOMAIN,click-rtb2-uswest.affinity.net
+DOMAIN,click-rtb2-uswest.branchdsp.io
 DOMAIN,click.a-ads.com
 DOMAIN,click.ad1.ru
 DOMAIN,click.admaster.com.cn
@@ -5676,6 +5679,7 @@ DOMAIN,dsp-east.nativeads.com
 DOMAIN,dsp-eu.nativeads.com
 DOMAIN,dsp-impr2.youdao.com
 DOMAIN,dsp-service.admatic.de
+DOMAIN,dsp-static.nativeads.com
 DOMAIN,dsp-track-global.zmaticoo.com
 DOMAIN,dsp-tracking.unityads.unity3d.com
 DOMAIN,dsp-vast.unityads.unity3d.com
@@ -8587,6 +8591,7 @@ DOMAIN,rtb-useast-v4.nasrev.com
 DOMAIN,rtb-useast-v4.nexrtb.com
 DOMAIN,rtb-useast-v4.pshb.me
 DOMAIN,rtb-useast-v4.pubsfusion.com
+DOMAIN,rtb-useast-v4.reload.ad
 DOMAIN,rtb-useast-v4.revbid.net
 DOMAIN,rtb-useast-v4.rtbyield.com
 DOMAIN,rtb-useast-v4.santaads.com
