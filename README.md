@@ -60,3 +60,16 @@
 - 以规则类型、匹配值及附加参数为键，首次出现优先。duplicates.tsv 记录忽略项与保留项。基础文件中其余规则可随时恢复。
 - 可选 Optional-Ads.plugin 将上游 6 条接口拒绝改为返回空 JSON 字典，涉及知乎、微博、淘宝、闲鱼、百度地图。仅在了解 HTTPS 解密影响后单独使用，需复写和对应四个主机的 MitM。默认整合不解密 HTTPS。
 - [自动同步](https://github.com/qjw951215-collab/Loon-Rules/actions/workflows/sync.yml) 每 4 小时检查一次上游，计划于北京时间 01:53、05:53、09:53、13:53、17:53、21:53 运行，也可手动运行。钱包读取 stash 分支，其他四个源读取 main。上方版本和数量为初始快照。保留 source/base.txt，校验失败或 Remote.txt 变化时停止发布，保留上一版。已导入的列表地址不变，客户端需更新远程规则。保留 notices 内的来源及许可文件。发布前确认有权分发基础规则。
+
+## 支持项目 / Support this project
+
+如果这个项目为你节省了时间、解决了实际问题，欢迎自愿请维护者喝杯咖啡，支持项目后续工作，包括上游规则同步、规则校验与 Loon 兼容性核对。每一份鼓励都能让持续维护多一份动力。
+
+| 支付宝 | 微信支付 |
+| :---: | :---: |
+| <a href="https://raw.githubusercontent.com/qjw951215-collab/Solar-Multi-Model-MCP/main/docs/assets/support/alipay.jpg"><img src="https://raw.githubusercontent.com/qjw951215-collab/Solar-Multi-Model-MCP/main/docs/assets/support/alipay.jpg" alt="支付宝自愿赞赏二维码" width="180"></a> | <a href="https://raw.githubusercontent.com/qjw951215-collab/Solar-Multi-Model-MCP/main/docs/assets/support/wechat.jpg"><img src="https://raw.githubusercontent.com/qjw951215-collab/Solar-Multi-Model-MCP/main/docs/assets/support/wechat.jpg" alt="微信自愿赞赏二维码" width="180"></a> |
+| [查看原图](https://raw.githubusercontent.com/qjw951215-collab/Solar-Multi-Model-MCP/main/docs/assets/support/alipay.jpg) | [查看原图](https://raw.githubusercontent.com/qjw951215-collab/Solar-Multi-Model-MCP/main/docs/assets/support/wechat.jpg) |
+
+**赞赏完全自愿。** 本仓库现有免费功能和使用方式保持不变，是否赞赏不影响下载、订阅或更新，也不承诺额外服务。感谢每一位使用、反馈和支持此项目的朋友！
+
+欢迎 Star 或通过 [Issues](https://github.com/qjw951215-collab/Loon-Rules/issues) 提交问题；请不要附上账号、密码或私有订阅地址。
