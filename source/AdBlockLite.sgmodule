@@ -4360,6 +4360,7 @@ DOMAIN,adx.chip.de,REJECT
 DOMAIN,adx.com.ru,REJECT
 DOMAIN,adx.dable.io,REJECT
 DOMAIN,adx.dlads.cn,REJECT
+DOMAIN,adx.frumdle.com,REJECT
 DOMAIN,adx.fulcrum.com.fj,REJECT
 DOMAIN,adx.g.doubleclick.net,REJECT
 DOMAIN,adx.gayboy.at,REJECT
@@ -6132,7 +6133,6 @@ DOMAIN,eus.rubiconproject.com.edgekey.net,REJECT
 DOMAIN,euw.adserver.snapads.com,REJECT
 DOMAIN,eux6eonqhd.com,REJECT
 DOMAIN,eva-ad.24hstatic.com,REJECT
-DOMAIN,event-us.ssp.taxssp.com,REJECT
 DOMAIN,event.ad.cpe.dotomi.com,REJECT
 DOMAIN,event.prod.bidr.io,REJECT
 DOMAIN,eventlog.outbrain.com,REJECT
@@ -7875,6 +7875,7 @@ DOMAIN,nadvideo2.baidu.com,REJECT
 DOMAIN,nah9b3ag8.com,REJECT
 DOMAIN,nahg4lhbr.com,REJECT
 DOMAIN,nannvshuo.com,REJECT
+DOMAIN,naqcghaj5w.com,REJECT
 DOMAIN,nar17stuqf.com,REJECT
 DOMAIN,nashira.iad-06.braze.com,REJECT
 DOMAIN,nata.ero-advertising.com,REJECT
@@ -8019,6 +8020,7 @@ DOMAIN,o4sfphas9l.com,REJECT
 DOMAIN,o522zsxbgf.com,REJECT
 DOMAIN,o5y2zd1lq8.com,REJECT
 DOMAIN,o8agbq0qwm.com,REJECT
+DOMAIN,o8aztu8uc.com,REJECT
 DOMAIN,o9gvxuj9t6.com,REJECT
 DOMAIN,o9m5znv8ta.com,REJECT
 DOMAIN,oa83fs5udz.com,REJECT
@@ -9717,6 +9719,8 @@ DOMAIN,ssp.send.microad.jp,REJECT
 DOMAIN,ssp.send.microadinc.com,REJECT
 DOMAIN,ssp.seznam.cz,REJECT
 DOMAIN,ssp.streamrail.net,REJECT
+DOMAIN,ssp.taxsdk.com,REJECT
+DOMAIN,ssp.taxsdkgo.com,REJECT
 DOMAIN,ssp.xiaomi.com,REJECT
 DOMAIN,ssp.zf313.com,REJECT
 DOMAIN,sspservice.ad-survey.com,REJECT
@@ -10355,6 +10359,7 @@ DOMAIN,uxee5bmf1k.com,REJECT
 DOMAIN,uxkjxzq7wh.com,REJECT
 DOMAIN,uxnsiyuew.com,REJECT
 DOMAIN,uxtlrah.com,REJECT
+DOMAIN,uy2453txem.com,REJECT
 DOMAIN,uyfv.cn,REJECT
 DOMAIN,uyux77jurw.com,REJECT
 DOMAIN,uzhrtuyij.com,REJECT
