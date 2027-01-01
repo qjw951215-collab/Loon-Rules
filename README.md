@@ -23,6 +23,12 @@
 
 共用清单收录广告视频和广告 SDK 的精确别名。Loon 另外用四条通配规则匹配 `dizgslb.com` 上标有 `-reading-ad` 的视频主机、`ads3-normal-` 和 `ads5-normal-` 开头的字节广告线路，以及穿山甲的两字符线路名。构建时检查广告会被拒绝，并验证正片、封面和设备注册样例未被误拦。广告和正片共用接口、提前缓存的内容及应用内倒计时仍可能出现。依赖激励视频的功能可能受影响。
 
+## 开屏广告补充
+
+Loon 通过原有公共上游 [Shadowrocket-Stash-AdBlock](https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock) 同步 [AWAvenue 秋风广告规则](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) 中经筛选的广告域名，仍使用原有 [05-REJECT](rules/05-REJECT.list)，不新增订阅或 HTTPS 解密规则。只继承上游实际已发布的条目，不导入整份第三方过滤器；已保留 AI、钱包、登录和正常内容的路由保护。Loon 本地规则也由同一来源生成。已有四小时自动同步与地址不变；客户端更新后以连接日志核对实际效果。
+
+AWAvenue 来源及 GPLv3 许可见 [notices/AWAvenue.txt](notices/AWAvenue.txt) 和 [notices/GPL-3.0.txt](notices/GPL-3.0.txt)。其规则及衍生部分遵循原许可；本仓库中其他来源的权利与许可不变。
+
 ## TikTok 分流
 
 复用原有的 `Tiktok` 策略组。远程配置请将 [26-Tiktok](rules/26-Tiktok.list) 放在 25-Microsoft 前面，避免 Microsoft 的 edgesuite.net 规则先匹配 TikTok 视频域名。已有订阅请手动调整顺序并更新列表。本地配置重新导入 [Rule] 段即可。
