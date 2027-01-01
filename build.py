@@ -101,7 +101,20 @@ for host in read('ChinaExtra.list'):
     reserved.add(host)
 start=next(i for i,rule in enumerate(rows) if rule.endswith(',DIRECT'))
 end=next(i for i in range(start,len(rows)) if not rows[i].endswith(',DIRECT'))
-rows[end:end]=supplement
+# Nexitally's official login documentation requires ordinary direct access:
+# https://nexitally-1.gitbook.io/nexitally-wen-dang-zhong-xin/nexitally-wen-dang-dao-hang/shadowrocket-xiao-huo-jian
+# Use only the two documented web hostnames, not other service/subscription
+# domains or a keyword/wildcard. Keep the existing 06-DIRECT segment and URLs.
+website_direct = ('DOMAIN,nxonearth.com,DIRECT', 'DOMAIN,www.nxonearth.com,DIRECT')
+website_additions = []
+for route in website_direct:
+    existing = seen.get(tuple(route.split(',')[:2]))
+    if existing and existing != route:
+        raise ValueError('Review conflicting official website route: ' + existing)
+    if not existing:
+        website_additions.append(route)
+rows[start:start] = website_additions
+rows[end+len(website_additions):end+len(website_additions)]=supplement
 print('Domestic additions:',len(supplement))
 assert rows[-1]=='FINAL,✈️Final'
 write('Loon-Rule.txt',['[Rule]']+rows)
@@ -115,6 +128,10 @@ def match(host):
                 or (t=='DOMAIN-KEYWORD' and k in host)
                 or (t=='DOMAIN-WILDCARD' and fnmatchcase(host,k))):
             return p
+for host in ('nxonearth.com', 'www.nxonearth.com'):
+    assert match(host) == 'DIRECT', (host,match(host))
+for host in ('notnxonearth.com', 'nxonearth.com.example.org', 'unrelated.nxonearth.com'):
+    assert match(host) is None, (host,match(host))
 for host,p in [('guzzoni.apple.com','AI'),('mask-api.icloud.com','AI'),('chatgpt.com','AI'),('www.apple.com','Apple'),('push.apple.com','Proxies'),('krak.app','wallet'),('api.bybit.com','wallet'),('bitkeep.io','wallet'),('www.baidu.com','DIRECT'),('003store.com','REJECT')]:
     assert match(host)==p,(host,match(host))
 # Exercise the wallet provider before Crypto, domestic and ad rules.

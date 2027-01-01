@@ -11518,6 +11518,8 @@ DOMAIN-WILDCARD,v*-reading-ad.dizgslb.com,REJECT
 DOMAIN-WILDCARD,ads3-normal-*.zijieapi.com,REJECT
 DOMAIN-WILDCARD,ads5-normal-*.zijieapi.com,REJECT
 DOMAIN-WILDCARD,pangolin-??.snssdk.com,REJECT
+DOMAIN,nxonearth.com,DIRECT
+DOMAIN,www.nxonearth.com,DIRECT
 DOMAIN-SUFFIX,10010.com,DIRECT
 DOMAIN-SUFFIX,126.com,DIRECT
 DOMAIN-SUFFIX,126.net,DIRECT
