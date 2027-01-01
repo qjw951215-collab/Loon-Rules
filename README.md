@@ -25,7 +25,7 @@
 
 ## 开屏广告补充
 
-Loon 通过原有公共上游 [Shadowrocket-Stash-AdBlock](https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock) 同步 [AWAvenue 秋风广告规则](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) 中经筛选的广告域名，仍使用原有 [05-REJECT](rules/05-REJECT.list)，不新增订阅或 HTTPS 解密规则。只继承上游实际已发布的条目，不导入整份第三方过滤器；已保留 AI、钱包、登录和正常内容的路由保护。Loon 本地规则也由同一来源生成。已有四小时自动同步与地址不变；客户端更新后以连接日志核对实际效果。
+Loon 通过原有公共上游 [Shadowrocket-Stash-AdBlock](https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock) 同步 [AWAvenue 秋风广告规则](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) 原版全部无条件域名后缀规则，只排除必要的 Siri/GPT、支付、登录和正常内容保护冲突。仍使用原有 [05-REJECT](rules/05-REJECT.list)，不新增订阅或 HTTPS 解密规则。上游保留既有精确广告域名及其他规则；此次原版 1,020 个后缀保留 952 个、排除 68 个，去除既有重复后新增 948 个后缀。数量随上游和必要保护更新变化。Loon 本地规则由同一来源生成。每四小时自动同步、原地址不变；客户端更新后以连接日志核对实际效果。
 
 AWAvenue 来源及 GPLv3 许可见 [notices/AWAvenue.txt](notices/AWAvenue.txt) 和 [notices/GPL-3.0.txt](notices/GPL-3.0.txt)。其规则及衍生部分遵循原许可；本仓库中其他来源的权利与许可不变。
 
