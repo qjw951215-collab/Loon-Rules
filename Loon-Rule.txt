@@ -14848,7 +14848,6 @@ DOMAIN-SUFFIX,faw-vw.com,DIRECT
 DOMAIN-SUFFIX,faxingbao.com,DIRECT
 DOMAIN-SUFFIX,fazhipro.com,DIRECT
 DOMAIN-SUFFIX,fbank.com,DIRECT
-DOMAIN-SUFFIX,fcbox.com,DIRECT
 DOMAIN-SUFFIX,fcboxmall.com,DIRECT
 DOMAIN-SUFFIX,fdcyun.com,DIRECT
 DOMAIN-SUFFIX,fedlearner.net,DIRECT
@@ -15222,7 +15221,6 @@ DOMAIN-SUFFIX,hexun.com,DIRECT
 DOMAIN-SUFFIX,heytap.com,DIRECT
 DOMAIN-SUFFIX,heytapcs.com,DIRECT
 DOMAIN-SUFFIX,heytapdownload.com,DIRECT
-DOMAIN-SUFFIX,heytapimage.com,DIRECT
 DOMAIN-SUFFIX,heytea.com,DIRECT
 DOMAIN-SUFFIX,hf-aw.com,DIRECT
 DOMAIN-SUFFIX,hftfund.com,DIRECT
@@ -15516,7 +15514,6 @@ DOMAIN-SUFFIX,ireader.com,DIRECT
 DOMAIN-SUFFIX,irs01.com,DIRECT
 DOMAIN-SUFFIX,irsnp.com,DIRECT
 DOMAIN-SUFFIX,isealsuite.com,DIRECT
-DOMAIN-SUFFIX,ishansong.com,DIRECT
 DOMAIN-SUFFIX,ishumei.com,DIRECT
 DOMAIN-SUFFIX,ishuqi.com,DIRECT
 DOMAIN-SUFFIX,ispqcloud.com,DIRECT
@@ -15862,7 +15859,6 @@ DOMAIN-SUFFIX,knewsmart.com,DIRECT
 DOMAIN-SUFFIX,knownsec.com,DIRECT
 DOMAIN-SUFFIX,komect.com,DIRECT
 DOMAIN-SUFFIX,kongfz.com,DIRECT
-DOMAIN-SUFFIX,konka.com,DIRECT
 DOMAIN-SUFFIX,koocdn.com,DIRECT
 DOMAIN-SUFFIX,kookong.com,DIRECT
 DOMAIN-SUFFIX,koolearn.com,DIRECT
@@ -17859,7 +17855,6 @@ DOMAIN-SUFFIX,xuexitong.com,DIRECT
 DOMAIN-SUFFIX,xundupdf.com,DIRECT
 DOMAIN-SUFFIX,xunfeixxj.com,DIRECT
 DOMAIN-SUFFIX,xunjiepdf.com,DIRECT
-DOMAIN-SUFFIX,xunlei.com,DIRECT
 DOMAIN-SUFFIX,xunyou.com,DIRECT
 DOMAIN-SUFFIX,xwbank.com,DIRECT
 DOMAIN-SUFFIX,xxrsm.com,DIRECT
@@ -21447,6 +21442,7 @@ DOMAIN,viayoo.com,🎯Direct
 DOMAIN-SUFFIX,volces.com,🎯Direct
 DOMAIN-SUFFIX,xiaote.net,🎯Direct
 DOMAIN-SUFFIX,xincai.com,🎯Direct
+DOMAIN-SUFFIX,xunlei.com,🎯Direct
 DOMAIN-SUFFIX,youdao.com,🎯Direct
 DOMAIN-SUFFIX,yximgs.com,🎯Direct
 DOMAIN-SUFFIX,360simg.com,🎯Direct
@@ -21551,6 +21547,7 @@ DOMAIN-SUFFIX,alicloudccp.com,🎯Direct
 DOMAIN-SUFFIX,baidustatic.com,🎯Direct
 DOMAIN,config.ubnt.com,🎯Direct
 DOMAIN-SUFFIX,geovisearth.com,🎯Direct
+DOMAIN-SUFFIX,heytapimage.com,🎯Direct
 DOMAIN-SUFFIX,laiqukankan.com,🎯Direct
 DOMAIN-SUFFIX,landiannews.com,🎯Direct
 DOMAIN-SUFFIX,steam.ksyna.com,🎯Direct
