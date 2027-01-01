@@ -1,0 +1,17 @@
+AWAvenue Ads Rule / AWAvenue 秋风广告规则
+Upstream: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
+License: GNU General Public License, version 3 (GPL-3.0).
+Original license: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
+Original rules: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/AWAvenue-Ads-Rule.txt
+Project attribution: AWAvenue Ads Rule maintainers and contributors.
+
+Modified distribution: a reviewed subset of upstream ad hostnames is filtered
+by Shadowrocket-Stash-AdBlock, then converted by Loon-Rules/build.py to the
+existing Loon DOMAIN/REJECT rules. The complete shared generated source and
+its corresponding build materials are available at:
+https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock
+https://github.com/qjw951215-collab/Loon-Rules/blob/main/source/AdBlockLite.sgmodule
+https://github.com/qjw951215-collab/Loon-Rules/blob/main/build.py
+The covered rules and their modifications are distributed under GPLv3;
+see the full license in GPL-3.0.txt. Other components retain their own notices
+and applicable licenses. No upstream documentation, artwork, or logo is copied.
