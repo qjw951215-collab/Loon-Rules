@@ -5,9 +5,11 @@ Original license: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LIC
 Original rules: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/AWAvenue-Ads-Rule.txt
 Project attribution: AWAvenue Ads Rule maintainers and contributors.
 
-Modified distribution: a reviewed subset of upstream ad hostnames is filtered
-by Shadowrocket-Stash-AdBlock, then converted by Loon-Rules/build.py to the
-existing Loon DOMAIN/REJECT rules. The complete shared generated source and
+Modified distribution: Shadowrocket-Stash-AdBlock incorporates the original
+unconditional upstream domain-suffix rules, except necessary Siri/GPT, payment,
+sign-in, and normal-content protection exclusions; existing exact ad rules are
+retained. Loon-Rules/build.py converts them to the existing Loon DOMAIN and
+DOMAIN-SUFFIX / REJECT rules. The complete shared generated source and
 its corresponding build materials are available at:
 https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock
 https://github.com/qjw951215-collab/Loon-Rules/blob/main/source/AdBlockLite.sgmodule
