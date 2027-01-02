@@ -1850,6 +1850,7 @@ DOMAIN,ad.insight.a-i-ad.com,REJECT
 DOMAIN,ad.insightexpress.com,REJECT
 DOMAIN,ad.insightexpressai.com,REJECT
 DOMAIN,ad.inston.ltd,REJECT
+DOMAIN,ad.inter-edu.com,REJECT
 DOMAIN,ad.intl.xiaomi.com,REJECT
 DOMAIN,ad.intools.dev,REJECT
 DOMAIN,ad.iot.360.cn,REJECT
