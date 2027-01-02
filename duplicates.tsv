@@ -1,5 +1,4 @@
 source	ignored	first_match
-CN	DOMAIN-SUFFIX,cnzz.com,DIRECT	DOMAIN-SUFFIX,cnzz.com,REJECT
 Base	DOMAIN-SUFFIX,cqvip.com,Scholar	DOMAIN-SUFFIX,cqvip.com,DIRECT
 Base	DOMAIN-SUFFIX,pkulaw.com,Scholar	DOMAIN-SUFFIX,pkulaw.com,DIRECT
 Base	DOMAIN-SUFFIX,bybit.eu,Crypto	DOMAIN-SUFFIX,bybit.eu,wallet
@@ -22,13 +21,7 @@ Base	DOMAIN-SUFFIX,oaiusercontent.com,AI	DOMAIN-SUFFIX,oaiusercontent.com,AI
 Base	DOMAIN-SUFFIX,openai.com,AI	DOMAIN-SUFFIX,openai.com,AI
 Base	DOMAIN-SUFFIX,gemini.google.com,AI	DOMAIN-SUFFIX,gemini.google.com,AI
 Base	DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,AI	DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,AI
-Base	DOMAIN-SUFFIX,app-measurement.com,Google	DOMAIN-SUFFIX,app-measurement.com,REJECT
-Base	DOMAIN-SUFFIX,beacons.gvt2.com,Google	DOMAIN-SUFFIX,beacons.gvt2.com,REJECT
 Base	DOMAIN-SUFFIX,deepmind.com,Google	DOMAIN-SUFFIX,deepmind.com,AI
-Base	DOMAIN-SUFFIX,doubleclick-cn.net,Google	DOMAIN-SUFFIX,doubleclick-cn.net,REJECT
-Base	DOMAIN-SUFFIX,google-analytics.com,Google	DOMAIN-SUFFIX,google-analytics.com,REJECT
-Base	DOMAIN-SUFFIX,googleadservices-cn.com,Google	DOMAIN-SUFFIX,googleadservices-cn.com,REJECT
-Base	DOMAIN-SUFFIX,googletagservices-cn.com,Google	DOMAIN-SUFFIX,googletagservices-cn.com,REJECT
 Base	DOMAIN-SUFFIX,discomax.com,HBO	DOMAIN-SUFFIX,discomax.com,HBO
 Base	DOMAIN-SUFFIX,hbomax.com,HBO	DOMAIN-SUFFIX,hbomax.com,HBO
 Base	DOMAIN-SUFFIX,max.com,HBO	DOMAIN-SUFFIX,max.com,HBO
@@ -51,7 +44,7 @@ Base	DOMAIN-KEYWORD,google,Proxies	DOMAIN-KEYWORD,google,Google
 Base	DOMAIN-KEYWORD,youtube,Proxies	DOMAIN-KEYWORD,youtube,YouTube
 Base	DOMAIN-SUFFIX,ampproject.org,Proxies	DOMAIN-SUFFIX,ampproject.org,Google
 Base	DOMAIN-SUFFIX,android.com,Proxies	DOMAIN-SUFFIX,android.com,Google
-Base	DOMAIN-SUFFIX,app-measurement.com,Proxies	DOMAIN-SUFFIX,app-measurement.com,REJECT
+Base	DOMAIN-SUFFIX,app-measurement.com,Proxies	DOMAIN-SUFFIX,app-measurement.com,Google
 Base	DOMAIN-SUFFIX,appspot.com,Proxies	DOMAIN-SUFFIX,appspot.com,Google
 Base	DOMAIN-SUFFIX,aspnetcdn.com,Proxies	DOMAIN-SUFFIX,aspnetcdn.com,Microsoft
 Base	DOMAIN-SUFFIX,azureedge.net,Proxies	DOMAIN-SUFFIX,azureedge.net,Microsoft

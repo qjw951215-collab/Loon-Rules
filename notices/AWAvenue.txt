@@ -17,3 +17,5 @@ https://github.com/qjw951215-collab/Loon-Rules/blob/main/build.py
 The covered rules and their modifications are distributed under GPLv3;
 see the full license in GPL-3.0.txt. Other components retain their own notices
 and applicable licenses. No upstream documentation, artwork, or logo is copied.
+
+2027-01-02: Independent bulk and dedicated exact-host import withdrawn; historical attribution remains.
